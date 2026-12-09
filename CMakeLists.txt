@@ -7,7 +7,7 @@ if(MSVC)
     add_compile_options(/utf-8)
 endif()
 
-find_package(Qt6 6.2 REQUIRED COMPONENTS Core Sql)
+find_package(Qt6 6.2 REQUIRED COMPONENTS Core Sql Widgets)
 
 add_library(cinema_core STATIC
     src/Seat.cpp
@@ -22,16 +22,28 @@ add_library(cinema_core STATIC
 )
 
 target_include_directories(cinema_core PUBLIC include)
+
 target_link_libraries(cinema_core PUBLIC
     Qt6::Core
     Qt6::Sql
 )
 
-add_executable(cinema src/main.cpp)
+add_executable(cinema
+    src/main_gui.cpp
+    src/Gui.cpp
+)
 
-target_link_libraries(cinema PRIVATE cinema_core)
+target_link_libraries(cinema PRIVATE
+    cinema_core
+    Qt6::Widgets
+)
+
+add_executable(cinema_console src/main.cpp)
+
+target_link_libraries(cinema_console PRIVATE cinema_core)
 
 option(BUILD_TESTS "Build tests" OFF)
+
 if(BUILD_TESTS)
     enable_testing()
     add_subdirectory(tests)
