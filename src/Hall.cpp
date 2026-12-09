@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Реализация методов класса Hall
+ */
+
 #include "Hall.hpp"
 #include <stdexcept>
 #include <limits>

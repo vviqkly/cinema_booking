@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Реализация методов класса Movie
+ */
+
 #include "Movie.hpp"
 #include <stdexcept>
 

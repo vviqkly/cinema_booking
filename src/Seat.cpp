@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Реализация методов класса Seat.
+ */
+
 #include "Seat.hpp"
 #include <stdexcept>
 

@@ -1,8 +1,12 @@
+/**
+ * \file
+ * \brief Реализация методов класса Session, DaySession и EveningSession
+ */
 #include "Session.hpp"
 #include <stdexcept>
 #include <cmath>
-
-const double EveningSession::eveningMultiplier = 1.2;
+ 
+const double EveningSession::eveningMultiplier = 1.2; ///< наценка на вечерние сеансы
 
 Session::Session(int id, int movieId, int hallId, const std::string& date,
     int startTime, int duration, double standardPrice, double vipPrice) : 
@@ -181,14 +185,14 @@ void Session::cancel()
     cancelled = true;
 }
 
-//
-double DaySession::getBasePrice(SeatType type) const
+// DaySession
+double DaySession::getBasePrice(SeatType type) const ///< цена для дневного сеанса
 {
     return getPriceWithoutMultiplier(type);
 }
 
-//
-double EveningSession::getBasePrice(SeatType type) const
+// EveningSession
+double EveningSession::getBasePrice(SeatType type) const ///< цена для вечернего сеанса
 {
     return getPriceWithoutMultiplier(type) * eveningMultiplier;
 }
