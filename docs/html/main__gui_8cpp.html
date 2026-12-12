@@ -1,0 +1,241 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Файл src/main_gui.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('main__gui_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Файл main_gui.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Запуск графического интерфейса кинотеатра  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="Cinema_8hpp_source.html">Cinema.hpp</a>&quot;</code><br />
+<code>#include &lt;QApplication&gt;</code><br />
+<code>#include &lt;QSqlDatabase&gt;</code><br />
+<code>#include &lt;QMessageBox&gt;</code><br />
+<code>#include &lt;filesystem&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для main_gui.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="main__gui_8cpp__incl.png" border="0" usemap="#asrc_2main__gui_8cpp" loading="lazy" alt=""/></div>
+<map name="asrc_2main__gui_8cpp" id="asrc_2main__gui_8cpp">
+<area shape="rect" title="Запуск графического интерфейса кинотеатра" alt="" coords="660,5,792,33"/>
+<area shape="rect" href="Cinema_8hpp.html" title="Класс кинотеатра и функции для работы с БД" alt="" coords="350,81,449,109"/>
+<area shape="poly" title=" " alt="" coords="665,35,465,81,464,76,670,32"/>
+<area shape="rect" title=" " alt="" coords="472,81,577,109"/>
+<area shape="poly" title=" " alt="" coords="688,35,576,78,574,73,692,32"/>
+<area shape="rect" title=" " alt="" coords="601,81,715,109"/>
+<area shape="poly" title=" " alt="" coords="716,32,682,72,679,67,712,35"/>
+<area shape="rect" title=" " alt="" coords="738,81,852,109"/>
+<area shape="poly" title=" " alt="" coords="739,31,775,70,770,69,738,36"/>
+<area shape="rect" title=" " alt="" coords="876,81,965,109"/>
+<area shape="poly" title=" " alt="" coords="761,31,875,75,869,76,761,36"/>
+<area shape="rect" title=" " alt="" coords="990,81,1075,109"/>
+<area shape="poly" title=" " alt="" coords="781,31,978,79,972,80,781,36"/>
+<area shape="rect" href="Movie_8hpp.html" title="Класс фильма" alt="" coords="5,157,95,184"/>
+<area shape="poly" title=" " alt="" coords="348,109,111,159,109,154,350,104"/>
+<area shape="rect" href="Hall_8hpp.html" title="Класс зала кинотеатра" alt="" coords="243,157,318,184"/>
+<area shape="poly" title=" " alt="" coords="376,111,316,151,313,146,380,108"/>
+<area shape="rect" title=" " alt="" coords="315,232,377,260"/>
+<area shape="poly" title=" " alt="" coords="397,107,358,219,354,216,393,111"/>
+<area shape="rect" href="Session_8hpp.html" title="Классы сеансов (дневной, вечерний/ночной)." alt="" coords="119,157,218,184"/>
+<area shape="poly" title=" " alt="" coords="356,111,226,154,223,149,360,107"/>
+<area shape="rect" href="Booking_8hpp.html" title="Класс бронирования" alt="" coords="392,157,494,184"/>
+<area shape="poly" title=" " alt="" coords="408,107,430,144,425,143,406,112"/>
+<area shape="rect" title=" " alt="" coords="518,157,595,184"/>
+<area shape="poly" title=" " alt="" coords="428,107,518,149,513,150,427,112"/>
+<area shape="rect" title=" " alt="" coords="619,157,678,184"/>
+<area shape="poly" title=" " alt="" coords="445,107,606,155,601,156,445,112"/>
+<area shape="rect" title=" " alt="" coords="702,157,771,184"/>
+<area shape="poly" title=" " alt="" coords="449,104,690,155,685,157,449,109"/>
+<area shape="rect" title=" " alt="" coords="322,384,402,411"/>
+<area shape="poly" title=" " alt="" coords="64,182,142,251,195,293,251,333,324,376,318,376,249,338,192,297,139,255,63,187"/>
+<area shape="rect" title=" " alt="" coords="182,232,240,260"/>
+<area shape="poly" title=" " alt="" coords="79,182,171,224,167,227,79,188"/>
+<area shape="poly" title=" " alt="" coords="270,183,236,223,232,219,266,187"/>
+<area shape="rect" href="Seat_8hpp.html" title="Класс сиденья (места) в зале" alt="" coords="262,308,340,336"/>
+<area shape="poly" title=" " alt="" coords="284,182,299,293,294,292,281,187"/>
+<area shape="poly" title=" " alt="" coords="293,182,327,221,322,221,292,187"/>
+<area shape="poly" title=" " alt="" coords="313,334,344,372,339,371,311,339"/>
+<area shape="poly" title=" " alt="" coords="177,182,199,219,194,219,176,187"/>
+<area shape="poly" title=" " alt="" coords="166,182,163,220,165,240,172,259,187,276,206,289,249,309,244,310,203,294,183,280,168,261,160,242,157,220,164,187"/>
+<area shape="poly" title=" " alt="" coords="463,182,481,198,497,216,507,238,505,261,483,297,456,329,426,356,397,377,395,372,423,352,452,326,479,294,499,259,501,239,493,219,478,201,462,188"/>
+<area shape="poly" title=" " alt="" coords="400,186,257,233,255,228,404,183"/>
+<area shape="poly" title=" " alt="" coords="428,184,377,225,374,221,424,186"/>
+<area shape="rect" href="Ticket_8hpp.html" title="Класс билета" alt="" coords="402,232,490,260"/>
+<area shape="poly" title=" " alt="" coords="445,183,447,218,443,215,442,187"/>
+<area shape="poly" title=" " alt="" coords="441,259,379,372,375,368,436,261"/>
+<area shape="poly" title=" " alt="" coords="423,260,341,303,339,298,418,262"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a3d11fd232a283ac6662e99f4550bf27f" id="r_a3d11fd232a283ac6662e99f4550bf27f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d11fd232a283ac6662e99f4550bf27f">runGui</a> (<a class="el" href="classCinema.html">Cinema</a> &amp;cinema, QSqlDatabase &amp;db)</td></tr>
+<tr class="memdesc:a3d11fd232a283ac6662e99f4550bf27f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создание и запуск графического интерфейса  <br /></td></tr>
+<tr class="memitem:a0ddf1224851353fc92bfbff6f499fa97" id="r_a0ddf1224851353fc92bfbff6f499fa97"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ddf1224851353fc92bfbff6f499fa97">main</a> (int argc, char *argv[])</td></tr>
+<tr class="memdesc:a0ddf1224851353fc92bfbff6f499fa97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запуск графической версии  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Запуск графического интерфейса кинотеатра </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="a0ddf1224851353fc92bfbff6f499fa97" name="a0ddf1224851353fc92bfbff6f499fa97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ddf1224851353fc92bfbff6f499fa97">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>argv</em></span>[]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Запуск графической версии </p>
+<p>Проверка наличия БД, загрузка данных и запуск интерфейса </p><dl class="section return"><dt>Возвращает</dt><dd>код завершения приложения </dd></dl>
+
+</div>
+</div>
+<a id="a3d11fd232a283ac6662e99f4550bf27f" name="a3d11fd232a283ac6662e99f4550bf27f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d11fd232a283ac6662e99f4550bf27f">&#9670;&#160;</a></span>runGui()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int runGui </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classCinema.html">Cinema</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cinema</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QSqlDatabase &amp;</td>          <td class="paramname"><span class="paramname"><em>db</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создание и запуск графического интерфейса </p>
+<p>Вкладки: афиша, мои бронирования, администратор. Обработка действий пользователя с помощью сигналов и лямбда-функций </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cinema</td><td>кинотеатр </td></tr>
+    <tr><td class="paramname">db</td><td>подключение к БД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>код завершения приложения </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="main__gui_8cpp.html">main_gui.cpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

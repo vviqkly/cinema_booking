@@ -1,0 +1,275 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Класс DaySession</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classDaySession.html','','classDaySession-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс DaySession</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Дневной сеанс  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="Session_8hpp_source.html">Session.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:DaySession:</div>
+<div class="dyncontent">
+<div class="center"><img src="classDaySession__inherit__graph.png" border="0" usemap="#aDaySession_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="aDaySession_inherit__map" id="aDaySession_inherit__map">
+<area shape="rect" title="Дневной сеанс" alt="" coords="46,595,168,689"/>
+<area shape="rect" href="classSession.html" title="Абстрактный класс сеанса" alt="" coords="5,5,208,547"/>
+<area shape="poly" title=" " alt="" coords="108,559,109,595,104,594,106,564"/>
+</map>
+</div>
+<div class="dynheader">
+Граф связей класса DaySession:</div>
+<div class="dyncontent">
+<div class="center"><img src="classDaySession__coll__graph.png" border="0" usemap="#aDaySession_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="aDaySession_coll__map" id="aDaySession_coll__map">
+<area shape="rect" title="Дневной сеанс" alt="" coords="46,595,168,689"/>
+<area shape="rect" href="classSession.html" title="Абстрактный класс сеанса" alt="" coords="5,5,208,547"/>
+<area shape="poly" title=" " alt="" coords="108,559,109,595,104,594,106,564"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a983c6370c9cabce2b41390bd7d16e59f" id="r_a983c6370c9cabce2b41390bd7d16e59f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a983c6370c9cabce2b41390bd7d16e59f">getBasePrice</a> (<a class="el" href="Seat_8hpp.html#a476531b8b779ebb4a8672ef5b44a4de2">SeatType</a> type) const override</td></tr>
+<tr class="memdesc:a983c6370c9cabce2b41390bd7d16e59f"><td class="mdescLeft">&#160;</td><td class="mdescRight">&lt; цена для дневного сеанса  <br /></td></tr>
+<tr class="memitem:a41f2d17cec2dc8559a4a7f15cd1fcfa8" id="r_a41f2d17cec2dc8559a4a7f15cd1fcfa8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session</a> (int <a class="el" href="classSession.html#a40fe33141283136858bf8f11b6f5cc46">id</a>, int <a class="el" href="classSession.html#a67e3d6f21936f54af9e4991630cf42a8">movieId</a>, int <a class="el" href="classSession.html#a32d74984344e32b454cae59004868c34">hallId</a>, const std::string &amp;<a class="el" href="classSession.html#ac48c1ea7194144aa4939260b485d88dc">date</a>, int <a class="el" href="classSession.html#a839e604d41847481bb7e84e99d0c3e57">startTime</a>, int <a class="el" href="classSession.html#a7f3c97bf693006320a3074a7d21d566d">duration</a>, double <a class="el" href="classSession.html#a22c2d37310156e038316ba7bcbcb8171">standardPrice</a>=500.0, double <a class="el" href="classSession.html#a300a45db61f2d736cd2f362f49ca85cb">vipPrice</a>=800.0)</td></tr>
+<tr class="memdesc:a41f2d17cec2dc8559a4a7f15cd1fcfa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор с проверкой на корректность ввода  <br /></td></tr>
+<tr class="inherit_header pub_methods_classSession"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classSession')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Открытые члены унаследованные от <a class="el" href="classSession.html">Session</a></td></tr>
+<tr class="memitem:a41f2d17cec2dc8559a4a7f15cd1fcfa8 inherit pub_methods_classSession" id="r_a41f2d17cec2dc8559a4a7f15cd1fcfa8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session</a> (int <a class="el" href="classSession.html#a40fe33141283136858bf8f11b6f5cc46">id</a>, int <a class="el" href="classSession.html#a67e3d6f21936f54af9e4991630cf42a8">movieId</a>, int <a class="el" href="classSession.html#a32d74984344e32b454cae59004868c34">hallId</a>, const std::string &amp;<a class="el" href="classSession.html#ac48c1ea7194144aa4939260b485d88dc">date</a>, int <a class="el" href="classSession.html#a839e604d41847481bb7e84e99d0c3e57">startTime</a>, int <a class="el" href="classSession.html#a7f3c97bf693006320a3074a7d21d566d">duration</a>, double <a class="el" href="classSession.html#a22c2d37310156e038316ba7bcbcb8171">standardPrice</a>=500.0, double <a class="el" href="classSession.html#a300a45db61f2d736cd2f362f49ca85cb">vipPrice</a>=800.0)</td></tr>
+<tr class="memdesc:a41f2d17cec2dc8559a4a7f15cd1fcfa8 inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор с проверкой на корректность ввода  <br /></td></tr>
+<tr class="memitem:a7cc41ca6f056ce6224c2bcbb0b8ec9cf inherit pub_methods_classSession" id="r_a7cc41ca6f056ce6224c2bcbb0b8ec9cf"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a7cc41ca6f056ce6224c2bcbb0b8ec9cf">~Session</a> ()=default</td></tr>
+<tr class="memdesc:a7cc41ca6f056ce6224c2bcbb0b8ec9cf inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">виртуальный деструктор  <br /></td></tr>
+<tr class="memitem:a1a9232e627b902f1ea1701f92423fddb inherit pub_methods_classSession" id="r_a1a9232e627b902f1ea1701f92423fddb"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a1a9232e627b902f1ea1701f92423fddb">getId</a> () const</td></tr>
+<tr class="memdesc:a1a9232e627b902f1ea1701f92423fddb inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геттеры для полей  <br /></td></tr>
+<tr class="memitem:a2d74c1d902c39db813ae241c7da0cb77 inherit pub_methods_classSession" id="r_a2d74c1d902c39db813ae241c7da0cb77"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a2d74c1d902c39db813ae241c7da0cb77">getMovieId</a> () const</td></tr>
+<tr class="memdesc:a2d74c1d902c39db813ae241c7da0cb77 inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">ID фильма  <br /></td></tr>
+<tr class="memitem:a626c38f1eaf48595123ca9f081d0eacf inherit pub_methods_classSession" id="r_a626c38f1eaf48595123ca9f081d0eacf"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a626c38f1eaf48595123ca9f081d0eacf">getHallId</a> () const</td></tr>
+<tr class="memdesc:a626c38f1eaf48595123ca9f081d0eacf inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">ID зала  <br /></td></tr>
+<tr class="memitem:a71b9df2de1483a92680ff1cd4a3d21af inherit pub_methods_classSession" id="r_a71b9df2de1483a92680ff1cd4a3d21af"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a71b9df2de1483a92680ff1cd4a3d21af">getDate</a> () const</td></tr>
+<tr class="memdesc:a71b9df2de1483a92680ff1cd4a3d21af inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">дата  <br /></td></tr>
+<tr class="memitem:aa4d80cc003bcbb43c5a941625ae0f66c inherit pub_methods_classSession" id="r_aa4d80cc003bcbb43c5a941625ae0f66c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#aa4d80cc003bcbb43c5a941625ae0f66c">getStartTime</a> () const</td></tr>
+<tr class="memdesc:aa4d80cc003bcbb43c5a941625ae0f66c inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">время начала (в минутах)  <br /></td></tr>
+<tr class="memitem:aa2b3cc85de98fc8a387c398cbcf3bcd8 inherit pub_methods_classSession" id="r_aa2b3cc85de98fc8a387c398cbcf3bcd8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#aa2b3cc85de98fc8a387c398cbcf3bcd8">getEndTime</a> () const</td></tr>
+<tr class="memdesc:aa2b3cc85de98fc8a387c398cbcf3bcd8 inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">время конца (в минутах)  <br /></td></tr>
+<tr class="memitem:a00c3d425bca7fb974cc02b255a1f4768 inherit pub_methods_classSession" id="r_a00c3d425bca7fb974cc02b255a1f4768"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a00c3d425bca7fb974cc02b255a1f4768">getEndDayOffset</a> () const</td></tr>
+<tr class="memdesc:a00c3d425bca7fb974cc02b255a1f4768 inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">смещение дня окончания относительно дня начала (для вечерних/ночных)  <br /></td></tr>
+<tr class="memitem:a3dbb708d46355ab8e508e4b4ed1fd61f inherit pub_methods_classSession" id="r_a3dbb708d46355ab8e508e4b4ed1fd61f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a3dbb708d46355ab8e508e4b4ed1fd61f">getDuration</a> () const</td></tr>
+<tr class="memdesc:a3dbb708d46355ab8e508e4b4ed1fd61f inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">продолжительность  <br /></td></tr>
+<tr class="memitem:aa4570b069c5c0abedbf8745d37117314 inherit pub_methods_classSession" id="r_aa4570b069c5c0abedbf8745d37117314"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#aa4570b069c5c0abedbf8745d37117314">getStandardPrice</a> () const</td></tr>
+<tr class="memdesc:aa4570b069c5c0abedbf8745d37117314 inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">базовая цена билета  <br /></td></tr>
+<tr class="memitem:a936bcd7d5536dce9ab7ddf9bfe46c6da inherit pub_methods_classSession" id="r_a936bcd7d5536dce9ab7ddf9bfe46c6da"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a936bcd7d5536dce9ab7ddf9bfe46c6da">getVipPrice</a> () const</td></tr>
+<tr class="memdesc:a936bcd7d5536dce9ab7ddf9bfe46c6da inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">цена билета на вип место  <br /></td></tr>
+<tr class="memitem:a833d3c34159741f83ad9b7a4f372529e inherit pub_methods_classSession" id="r_a833d3c34159741f83ad9b7a4f372529e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a833d3c34159741f83ad9b7a4f372529e">overlapsWith</a> (const <a class="el" href="classSession.html">Session</a> &amp;other) const</td></tr>
+<tr class="memdesc:a833d3c34159741f83ad9b7a4f372529e inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка пересечения сеансов  <br /></td></tr>
+<tr class="memitem:a8b78fa4eb8d9d7626bba4c952d8ac1be inherit pub_methods_classSession" id="r_a8b78fa4eb8d9d7626bba4c952d8ac1be"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a8b78fa4eb8d9d7626bba4c952d8ac1be">isCancelled</a> () const</td></tr>
+<tr class="memdesc:a8b78fa4eb8d9d7626bba4c952d8ac1be inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">проверка отменен сеанс или нет  <br /></td></tr>
+<tr class="memitem:aa6bf46a675f61424635ed4477060a01f inherit pub_methods_classSession" id="r_aa6bf46a675f61424635ed4477060a01f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#aa6bf46a675f61424635ed4477060a01f">cancel</a> ()</td></tr>
+<tr class="memdesc:aa6bf46a675f61424635ed4477060a01f inherit pub_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">отмена  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Дополнительные унаследованные члены</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classSession"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_classSession')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Открытые статические члены унаследованные от <a class="el" href="classSession.html">Session</a></td></tr>
+<tr class="memitem:a032f6dcead383d96019c126b7884da50 inherit pub_static_methods_classSession" id="r_a032f6dcead383d96019c126b7884da50"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#a032f6dcead383d96019c126b7884da50">isEveningTime</a> (int <a class="el" href="classSession.html#a839e604d41847481bb7e84e99d0c3e57">startTime</a>)</td></tr>
+<tr class="memdesc:a032f6dcead383d96019c126b7884da50 inherit pub_static_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка необходимости повышенного тарифа  <br /></td></tr>
+<tr class="inherit_header pro_methods_classSession"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_classSession')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Защищенные члены унаследованные от <a class="el" href="classSession.html">Session</a></td></tr>
+<tr class="memitem:aed2a3dabca102ac6641e4f410d7a9907 inherit pro_methods_classSession" id="r_aed2a3dabca102ac6641e4f410d7a9907"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSession.html#aed2a3dabca102ac6641e4f410d7a9907">getPriceWithoutMultiplier</a> (<a class="el" href="Seat_8hpp.html#a476531b8b779ebb4a8672ef5b44a4de2">SeatType</a> type) const</td></tr>
+<tr class="memdesc:aed2a3dabca102ac6641e4f410d7a9907 inherit pro_methods_classSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение стоимости места без учёта времени сеанса (с проверкой типа места).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Дневной сеанс </p>
+<p>без наценки </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a983c6370c9cabce2b41390bd7d16e59f" name="a983c6370c9cabce2b41390bd7d16e59f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a983c6370c9cabce2b41390bd7d16e59f">&#9670;&#160;</a></span>getBasePrice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double DaySession::getBasePrice </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="Seat_8hpp.html#a476531b8b779ebb4a8672ef5b44a4de2">SeatType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>&lt; цена для дневного сеанса </p>
+
+<p>Замещает <a class="el" href="classSession.html#ad96cb2f66fb9c2812b736af0f69ef69b">Session</a>.</p>
+
+</div>
+</div>
+<a id="a41f2d17cec2dc8559a4a7f15cd1fcfa8" name="a41f2d17cec2dc8559a4a7f15cd1fcfa8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41f2d17cec2dc8559a4a7f15cd1fcfa8">&#9670;&#160;</a></span>Session()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session::Session</a> </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>movieId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>hallId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>date</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>startTime</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>duration</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>standardPrice</em></span><span class="paramdefsep"> = </span><span class="paramdefval">500.0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>vipPrice</em></span><span class="paramdefsep"> = </span><span class="paramdefval">800.0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор с проверкой на корректность ввода </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>include/<a class="el" href="Session_8hpp_source.html">Session.hpp</a></li>
+<li>src/<a class="el" href="Session_8cpp.html">Session.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="classDaySession.html">DaySession</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

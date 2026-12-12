@@ -1,0 +1,159 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Исходный файл include/Movie.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('Movie_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Movie.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Movie_8hpp.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span></div>
+<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="classMovie.html">   13</a></span><span class="keyword">class </span><a class="code hl_function" href="classMovie.html#a8aed988923adc15888672404d306ddae">Movie</a></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="classMovie.html#a4265b536373191ad3dfe3057db52ae7a">   16</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classMovie.html#a4265b536373191ad3dfe3057db52ae7a">id</a>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classMovie.html#aff8dcdc37d431094bb453b4061b69d1c">   17</a></span>    std::string <a class="code hl_variable" href="classMovie.html#aff8dcdc37d431094bb453b4061b69d1c">title</a>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classMovie.html#ac7084eecdff0936114682cfd34215831">   18</a></span>    std::string <a class="code hl_variable" href="classMovie.html#ac7084eecdff0936114682cfd34215831">genre</a>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classMovie.html#afcbef9a4f3792b517a58ecaa21cc0753">   19</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classMovie.html#afcbef9a4f3792b517a58ecaa21cc0753">duration</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classMovie.html#af8220a4923dbce97854a6b68c8b2e2d9">   20</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classMovie.html#af8220a4923dbce97854a6b68c8b2e2d9">ageRating</a>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classMovie.html#a63e2f7263b81644b17ed9c01b6061ef8">   21</a></span>    std::string <a class="code hl_variable" href="classMovie.html#a63e2f7263b81644b17ed9c01b6061ef8">description</a>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_function" href="classMovie.html#a8aed988923adc15888672404d306ddae">Movie</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>, <span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classMovie.html#aff8dcdc37d431094bb453b4061b69d1c">title</a>, <span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classMovie.html#ac7084eecdff0936114682cfd34215831">genre</a>,</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="classMovie.html#afcbef9a4f3792b517a58ecaa21cc0753">duration</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="classMovie.html#af8220a4923dbce97854a6b68c8b2e2d9">ageRating</a>, <span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classMovie.html#a63e2f7263b81644b17ed9c01b6061ef8">description</a>);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classMovie.html#a0461a74117a9383cdc83c4d48d604294">getId</a>() <span class="keyword">const</span>;  </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classMovie.html#ac444d6c3d559fa7fc8e968617dcf95bd">getTitle</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classMovie.html#a4380da0101ed25d8f4831dc711344c66">getGenre</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classMovie.html#af783a5b4406ce41c79535507b1871790">getDuration</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classMovie.html#a4ba8f21896d7a5c5b38aad66b47c18ff">getAgeRating</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classMovie.html#a37e2bc4e7cab9f04a82ed7555b0a4f82">getDescription</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classMovie.html#ad822c4d54c0afd84bba541100ba482e5">setTitle</a>(<span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classMovie.html#aff8dcdc37d431094bb453b4061b69d1c">title</a>); </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classMovie.html#a87136068f2f96ca93bd8bb32667b2242">setGenre</a>(<span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classMovie.html#ac7084eecdff0936114682cfd34215831">genre</a>); </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classMovie.html#a111c4e3d3c7fc1bd63d85d5b5121475a">setDuration</a>(<span class="keywordtype">int</span> <a class="code hl_variable" href="classMovie.html#afcbef9a4f3792b517a58ecaa21cc0753">duration</a>); </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classMovie.html#a1aa63c0ef6ec4e4d7d42a675ebce71c5">setAgeRating</a>(<span class="keywordtype">int</span> <a class="code hl_variable" href="classMovie.html#af8220a4923dbce97854a6b68c8b2e2d9">ageRating</a>); </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classMovie.html#aeda7e82886b3308eb6282f84080b6215">setDescription</a>(<span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classMovie.html#a63e2f7263b81644b17ed9c01b6061ef8">description</a>); </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keyword">friend</span> std::ostream&amp; <a class="code hl_friend" href="classMovie.html#a14902e8e505b89a4390b16e511fc3540">operator&lt;&lt;</a>(std::ostream&amp; out, <span class="keyword">const</span> <a class="code hl_function" href="classMovie.html#a8aed988923adc15888672404d306ddae">Movie</a>&amp; movie);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>};</div>
+</div>
+<div class="ttc" id="aclassMovie_html_a0461a74117a9383cdc83c4d48d604294"><div class="ttname"><a href="classMovie.html#a0461a74117a9383cdc83c4d48d604294">Movie::getId</a></div><div class="ttdeci">int getId() const</div><div class="ttdoc">Геттеры для всех полей</div><div class="ttdef"><b>Определения</b> Movie.cpp:23</div></div>
+<div class="ttc" id="aclassMovie_html_a111c4e3d3c7fc1bd63d85d5b5121475a"><div class="ttname"><a href="classMovie.html#a111c4e3d3c7fc1bd63d85d5b5121475a">Movie::setDuration</a></div><div class="ttdeci">void setDuration(int duration)</div><div class="ttdoc">изменение продолжительности (проверка на положительное число)</div><div class="ttdef"><b>Определения</b> Movie.cpp:73</div></div>
+<div class="ttc" id="aclassMovie_html_a14902e8e505b89a4390b16e511fc3540"><div class="ttname"><a href="classMovie.html#a14902e8e505b89a4390b16e511fc3540">Movie::operator&lt;&lt;</a></div><div class="ttdeci">friend std::ostream &amp; operator&lt;&lt;(std::ostream &amp;out, const Movie &amp;movie)</div><div class="ttdoc">Вывод информации о фильме (все поля класса).</div><div class="ttdef"><b>Определения</b> Movie.cpp:96</div></div>
+<div class="ttc" id="aclassMovie_html_a1aa63c0ef6ec4e4d7d42a675ebce71c5"><div class="ttname"><a href="classMovie.html#a1aa63c0ef6ec4e4d7d42a675ebce71c5">Movie::setAgeRating</a></div><div class="ttdeci">void setAgeRating(int ageRating)</div><div class="ttdoc">изменение возрастного ограничения (проверка на положительное число)</div><div class="ttdef"><b>Определения</b> Movie.cpp:82</div></div>
+<div class="ttc" id="aclassMovie_html_a37e2bc4e7cab9f04a82ed7555b0a4f82"><div class="ttname"><a href="classMovie.html#a37e2bc4e7cab9f04a82ed7555b0a4f82">Movie::getDescription</a></div><div class="ttdeci">const std::string &amp; getDescription() const</div><div class="ttdoc">описание</div><div class="ttdef"><b>Определения</b> Movie.cpp:48</div></div>
+<div class="ttc" id="aclassMovie_html_a4265b536373191ad3dfe3057db52ae7a"><div class="ttname"><a href="classMovie.html#a4265b536373191ad3dfe3057db52ae7a">Movie::id</a></div><div class="ttdeci">int id</div><div class="ttdef"><b>Определения</b> Movie.hpp:16</div></div>
+<div class="ttc" id="aclassMovie_html_a4380da0101ed25d8f4831dc711344c66"><div class="ttname"><a href="classMovie.html#a4380da0101ed25d8f4831dc711344c66">Movie::getGenre</a></div><div class="ttdeci">const std::string &amp; getGenre() const</div><div class="ttdoc">жанр</div><div class="ttdef"><b>Определения</b> Movie.cpp:33</div></div>
+<div class="ttc" id="aclassMovie_html_a4ba8f21896d7a5c5b38aad66b47c18ff"><div class="ttname"><a href="classMovie.html#a4ba8f21896d7a5c5b38aad66b47c18ff">Movie::getAgeRating</a></div><div class="ttdeci">int getAgeRating() const</div><div class="ttdoc">возраст</div><div class="ttdef"><b>Определения</b> Movie.cpp:43</div></div>
+<div class="ttc" id="aclassMovie_html_a63e2f7263b81644b17ed9c01b6061ef8"><div class="ttname"><a href="classMovie.html#a63e2f7263b81644b17ed9c01b6061ef8">Movie::description</a></div><div class="ttdeci">std::string description</div><div class="ttdef"><b>Определения</b> Movie.hpp:21</div></div>
+<div class="ttc" id="aclassMovie_html_a87136068f2f96ca93bd8bb32667b2242"><div class="ttname"><a href="classMovie.html#a87136068f2f96ca93bd8bb32667b2242">Movie::setGenre</a></div><div class="ttdeci">void setGenre(const std::string &amp;genre)</div><div class="ttdoc">изменение жанра (проверка на непустой)</div><div class="ttdef"><b>Определения</b> Movie.cpp:63</div></div>
+<div class="ttc" id="aclassMovie_html_a8aed988923adc15888672404d306ddae"><div class="ttname"><a href="classMovie.html#a8aed988923adc15888672404d306ddae">Movie::Movie</a></div><div class="ttdeci">Movie(int id, const std::string &amp;title, const std::string &amp;genre, int duration, int ageRating, const std::string &amp;description)</div><div class="ttdoc">Конструктор с проверкой на корректность ввода</div><div class="ttdef"><b>Определения</b> Movie.cpp:9</div></div>
+<div class="ttc" id="aclassMovie_html_ac444d6c3d559fa7fc8e968617dcf95bd"><div class="ttname"><a href="classMovie.html#ac444d6c3d559fa7fc8e968617dcf95bd">Movie::getTitle</a></div><div class="ttdeci">const std::string &amp; getTitle() const</div><div class="ttdoc">название</div><div class="ttdef"><b>Определения</b> Movie.cpp:28</div></div>
+<div class="ttc" id="aclassMovie_html_ac7084eecdff0936114682cfd34215831"><div class="ttname"><a href="classMovie.html#ac7084eecdff0936114682cfd34215831">Movie::genre</a></div><div class="ttdeci">std::string genre</div><div class="ttdef"><b>Определения</b> Movie.hpp:18</div></div>
+<div class="ttc" id="aclassMovie_html_ad822c4d54c0afd84bba541100ba482e5"><div class="ttname"><a href="classMovie.html#ad822c4d54c0afd84bba541100ba482e5">Movie::setTitle</a></div><div class="ttdeci">void setTitle(const std::string &amp;title)</div><div class="ttdoc">Сеттеры для полей с проверками на корректность ввода</div><div class="ttdef"><b>Определения</b> Movie.cpp:53</div></div>
+<div class="ttc" id="aclassMovie_html_aeda7e82886b3308eb6282f84080b6215"><div class="ttname"><a href="classMovie.html#aeda7e82886b3308eb6282f84080b6215">Movie::setDescription</a></div><div class="ttdeci">void setDescription(const std::string &amp;description)</div><div class="ttdoc">изменение описания</div><div class="ttdef"><b>Определения</b> Movie.cpp:91</div></div>
+<div class="ttc" id="aclassMovie_html_af783a5b4406ce41c79535507b1871790"><div class="ttname"><a href="classMovie.html#af783a5b4406ce41c79535507b1871790">Movie::getDuration</a></div><div class="ttdeci">int getDuration() const</div><div class="ttdoc">продолжительность</div><div class="ttdef"><b>Определения</b> Movie.cpp:38</div></div>
+<div class="ttc" id="aclassMovie_html_af8220a4923dbce97854a6b68c8b2e2d9"><div class="ttname"><a href="classMovie.html#af8220a4923dbce97854a6b68c8b2e2d9">Movie::ageRating</a></div><div class="ttdeci">int ageRating</div><div class="ttdef"><b>Определения</b> Movie.hpp:20</div></div>
+<div class="ttc" id="aclassMovie_html_afcbef9a4f3792b517a58ecaa21cc0753"><div class="ttname"><a href="classMovie.html#afcbef9a4f3792b517a58ecaa21cc0753">Movie::duration</a></div><div class="ttdeci">int duration</div><div class="ttdef"><b>Определения</b> Movie.hpp:19</div></div>
+<div class="ttc" id="aclassMovie_html_aff8dcdc37d431094bb453b4061b69d1c"><div class="ttname"><a href="classMovie.html#aff8dcdc37d431094bb453b4061b69d1c">Movie::title</a></div><div class="ttdeci">std::string title</div><div class="ttdef"><b>Определения</b> Movie.hpp:17</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="Movie_8hpp.html">Movie.hpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

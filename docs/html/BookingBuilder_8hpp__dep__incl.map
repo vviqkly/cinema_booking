@@ -1,0 +1,9 @@
+<map id="include/BookingBuilder.hpp" name="include/BookingBuilder.hpp">
+<area shape="rect" id="Node000001" title="Класс для создания бронирования" alt="" coords="147,5,345,33"/>
+<area shape="rect" id="Node000002" href="$BookingBuilder_8cpp.html" title="Реализация методов класса BookingBuilder." alt="" coords="5,81,175,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,40,119,83,117,78,202,40"/>
+<area shape="rect" id="Node000003" href="$Gui_8cpp.html" title="Графический интерфейс кинотеатра (Qt)." alt="" coords="199,81,293,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="248,47,248,82,244,79,244,51"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Консольный интерфейс кинотеатра" alt="" coords="316,81,421,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="282,39,350,81,344,80,280,44"/>
+</map>

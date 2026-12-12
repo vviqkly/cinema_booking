@@ -1,0 +1,432 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Класс BookingBuilder</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classBookingBuilder.html','','classBookingBuilder-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс BookingBuilder</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Пошаговое создание бронирования (паттерн строитель).  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="BookingBuilder_8hpp_source.html">BookingBuilder.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Граф связей класса BookingBuilder:</div>
+<div class="dyncontent">
+<div class="center"><img src="classBookingBuilder__coll__graph.png" border="0" usemap="#aBookingBuilder_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="aBookingBuilder_coll__map" id="aBookingBuilder_coll__map">
+<area shape="rect" title="Пошаговое создание бронирования (паттерн строитель)." alt="" coords="5,575,164,848"/>
+<area shape="rect" href="classCinema.html" title="Кинотеатр" alt="" coords="20,5,149,502"/>
+<area shape="poly" title=" " alt="" coords="85,499,87,558,82,558,84,505"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a9b0c5c2caf972269b9911820fe701e18" id="r_a9b0c5c2caf972269b9911820fe701e18"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b0c5c2caf972269b9911820fe701e18">BookingBuilder</a> (<a class="el" href="classCinema.html">Cinema</a> &amp;<a class="el" href="#ae1a721b8ace29458f4193717f2928391">cinema</a>)</td></tr>
+<tr class="memdesc:a9b0c5c2caf972269b9911820fe701e18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор, инициализирует ссылку на кинотеатр  <br /></td></tr>
+<tr class="memitem:a677913f88680082f2dc1fd82072d4714" id="r_a677913f88680082f2dc1fd82072d4714"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a677913f88680082f2dc1fd82072d4714">setCustomerName</a> (const std::string &amp;name)</td></tr>
+<tr class="memdesc:a677913f88680082f2dc1fd82072d4714"><td class="mdescLeft">&#160;</td><td class="mdescRight">Установка имени посетителя (проверка на непустое).  <br /></td></tr>
+<tr class="memitem:aa5538898bb9149d934f40dec5ffa85d5" id="r_aa5538898bb9149d934f40dec5ffa85d5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5538898bb9149d934f40dec5ffa85d5">setSession</a> (int id)</td></tr>
+<tr class="memdesc:aa5538898bb9149d934f40dec5ffa85d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выбор сеанса с проверкой его существования и статуса  <br /></td></tr>
+<tr class="memitem:abc5961c66522f65368291e2243d15ea3" id="r_abc5961c66522f65368291e2243d15ea3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc5961c66522f65368291e2243d15ea3">addSeat</a> (int row, int number, <a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a> type)</td></tr>
+<tr class="memdesc:abc5961c66522f65368291e2243d15ea3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавление места к бронированию  <br /></td></tr>
+<tr class="memitem:a9235cb74cbf0130396bcd632d21c847b" id="r_a9235cb74cbf0130396bcd632d21c847b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9235cb74cbf0130396bcd632d21c847b">removeSeat</a> (int row, int number)</td></tr>
+<tr class="memdesc:a9235cb74cbf0130396bcd632d21c847b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Удаление места из выбранных  <br /></td></tr>
+<tr class="memitem:aa0bded34ad5ac0393615cb0b98e710d8" id="r_aa0bded34ad5ac0393615cb0b98e710d8"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0bded34ad5ac0393615cb0b98e710d8">getTotalPrice</a> () const</td></tr>
+<tr class="memdesc:aa0bded34ad5ac0393615cb0b98e710d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подсчёт стоимости выбранных мест до подтверждения бронирования  <br /></td></tr>
+<tr class="memitem:a7e9f7fd4563d7d1689ca50e16b9b559b" id="r_a7e9f7fd4563d7d1689ca50e16b9b559b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e9f7fd4563d7d1689ca50e16b9b559b">build</a> ()</td></tr>
+<tr class="memdesc:a7e9f7fd4563d7d1689ca50e16b9b559b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создание бронирования и сброс выбранных данных  <br /></td></tr>
+<tr class="memitem:ade9d04f7cab2c0e77cf0e1d3733b7016" id="r_ade9d04f7cab2c0e77cf0e1d3733b7016"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade9d04f7cab2c0e77cf0e1d3733b7016">reset</a> ()</td></tr>
+<tr class="memdesc:ade9d04f7cab2c0e77cf0e1d3733b7016"><td class="mdescLeft">&#160;</td><td class="mdescRight">сброс имени, ID сеанса и выбранных мест  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ae1a721b8ace29458f4193717f2928391" id="r_ae1a721b8ace29458f4193717f2928391"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCinema.html">Cinema</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1a721b8ace29458f4193717f2928391">cinema</a></td></tr>
+<tr class="memitem:a931e93c355cd795a7f9240f2a10ac2c5" id="r_a931e93c355cd795a7f9240f2a10ac2c5"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a931e93c355cd795a7f9240f2a10ac2c5">customerName</a></td></tr>
+<tr class="memitem:a641a69f7ef7ba5ae19e9f37f4c6e550d" id="r_a641a69f7ef7ba5ae19e9f37f4c6e550d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a641a69f7ef7ba5ae19e9f37f4c6e550d">sessionId</a> = 0</td></tr>
+<tr class="memitem:ade11477ffed3d58b99cff71e7b44b17f" id="r_ade11477ffed3d58b99cff71e7b44b17f"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="Cinema_8hpp.html#ae6b081223cd5fa68e6d90fbe9f3c4397">SeatSelection</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade11477ffed3d58b99cff71e7b44b17f">selections</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Пошаговое создание бронирования (паттерн строитель). </p>
+<p>Поля: ссылка на кинотеатр, имя посетителя, ID сеанса, вектор выбранных мест с типами билетов </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a9b0c5c2caf972269b9911820fe701e18" name="a9b0c5c2caf972269b9911820fe701e18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b0c5c2caf972269b9911820fe701e18">&#9670;&#160;</a></span>BookingBuilder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">BookingBuilder::BookingBuilder </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classCinema.html">Cinema</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cinema</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор, инициализирует ссылку на кинотеатр </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="abc5961c66522f65368291e2243d15ea3" name="abc5961c66522f65368291e2243d15ea3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc5961c66522f65368291e2243d15ea3">&#9670;&#160;</a></span>addSeat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BookingBuilder::addSeat </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>row</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>number</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Добавление места к бронированию </p>
+<p>Проверяется выбран ли сеанс, существует ли место, свободно ли оно, не выбрано ли дважды и корректен ли тип билета </p>
+
+</div>
+</div>
+<a id="a7e9f7fd4563d7d1689ca50e16b9b559b" name="a7e9f7fd4563d7d1689ca50e16b9b559b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e9f7fd4563d7d1689ca50e16b9b559b">&#9670;&#160;</a></span>build()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int BookingBuilder::build </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создание бронирования и сброс выбранных данных </p>
+<dl class="section return"><dt>Возвращает</dt><dd>ID созданного бронирования </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>если сеанс не выбран или место уже занято </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa0bded34ad5ac0393615cb0b98e710d8" name="aa0bded34ad5ac0393615cb0b98e710d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0bded34ad5ac0393615cb0b98e710d8">&#9670;&#160;</a></span>getTotalPrice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double BookingBuilder::getTotalPrice </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Подсчёт стоимости выбранных мест до подтверждения бронирования </p>
+
+</div>
+</div>
+<a id="a9235cb74cbf0130396bcd632d21c847b" name="a9235cb74cbf0130396bcd632d21c847b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9235cb74cbf0130396bcd632d21c847b">&#9670;&#160;</a></span>removeSeat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BookingBuilder::removeSeat </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>row</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Удаление места из выбранных </p>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>если место не выбрано </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ade9d04f7cab2c0e77cf0e1d3733b7016" name="ade9d04f7cab2c0e77cf0e1d3733b7016"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade9d04f7cab2c0e77cf0e1d3733b7016">&#9670;&#160;</a></span>reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BookingBuilder::reset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>сброс имени, ID сеанса и выбранных мест </p>
+
+</div>
+</div>
+<a id="a677913f88680082f2dc1fd82072d4714" name="a677913f88680082f2dc1fd82072d4714"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a677913f88680082f2dc1fd82072d4714">&#9670;&#160;</a></span>setCustomerName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BookingBuilder::setCustomerName </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Установка имени посетителя (проверка на непустое). </p>
+
+</div>
+</div>
+<a id="aa5538898bb9149d934f40dec5ffa85d5" name="aa5538898bb9149d934f40dec5ffa85d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5538898bb9149d934f40dec5ffa85d5">&#9670;&#160;</a></span>setSession()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BookingBuilder::setSession </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Выбор сеанса с проверкой его существования и статуса </p>
+<p>При смене сеанса выбранные места сбрасываются </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="ae1a721b8ace29458f4193717f2928391" name="ae1a721b8ace29458f4193717f2928391"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1a721b8ace29458f4193717f2928391">&#9670;&#160;</a></span>cinema</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classCinema.html">Cinema</a>&amp; BookingBuilder::cinema</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a931e93c355cd795a7f9240f2a10ac2c5" name="a931e93c355cd795a7f9240f2a10ac2c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a931e93c355cd795a7f9240f2a10ac2c5">&#9670;&#160;</a></span>customerName</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string BookingBuilder::customerName</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ade11477ffed3d58b99cff71e7b44b17f" name="ade11477ffed3d58b99cff71e7b44b17f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade11477ffed3d58b99cff71e7b44b17f">&#9670;&#160;</a></span>selections</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="Cinema_8hpp.html#ae6b081223cd5fa68e6d90fbe9f3c4397">SeatSelection</a>&gt; BookingBuilder::selections</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a641a69f7ef7ba5ae19e9f37f4c6e550d" name="a641a69f7ef7ba5ae19e9f37f4c6e550d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a641a69f7ef7ba5ae19e9f37f4c6e550d">&#9670;&#160;</a></span>sessionId</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int BookingBuilder::sessionId = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>include/<a class="el" href="BookingBuilder_8hpp_source.html">BookingBuilder.hpp</a></li>
+<li>src/<a class="el" href="BookingBuilder_8cpp.html">BookingBuilder.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="classBookingBuilder.html">BookingBuilder</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<map id="src/Hall.cpp" name="src/Hall.cpp">
+<area shape="rect" id="Node000001" title="Реализация методов класса Hall." alt="" coords="192,5,290,33"/>
+<area shape="rect" id="Node000002" href="$Hall_8hpp.html" title="Класс зала кинотеатра" alt="" coords="99,81,175,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,35,169,74,166,70,224,32"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="198,81,284,109"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="242,31,243,66,239,64,240,36"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="308,81,366,109"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="258,31,311,71,305,72,258,36"/>
+<area shape="rect" id="Node000003" href="$Seat_8hpp.html" title="Класс сиденья (места) в зале" alt="" coords="6,157,84,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,111,75,149,71,145,122,107"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="108,157,166,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="138,107,140,142,134,140,136,112"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="190,157,252,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="153,107,197,146,192,147,151,112"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,232,85,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="47,183,48,217,42,216,43,187"/>
+</map>

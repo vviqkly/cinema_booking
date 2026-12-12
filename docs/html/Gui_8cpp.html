@@ -1,0 +1,539 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Файл src/Gui.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('Gui_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Файл Gui.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Графический интерфейс кинотеатра (Qt).  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="Cinema_8hpp_source.html">Cinema.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="BookingBuilder_8hpp_source.html">BookingBuilder.hpp</a>&quot;</code><br />
+<code>#include &lt;QtWidgets&gt;</code><br />
+<code>#include &lt;QSqlDatabase&gt;</code><br />
+<code>#include &lt;QSignalBlocker&gt;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;set&gt;</code><br />
+<code>#include &lt;sstream&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для Gui.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="Gui_8cpp__incl.png" border="0" usemap="#asrc_2Gui_8cpp" loading="lazy" alt=""/></div>
+<map name="asrc_2Gui_8cpp" id="asrc_2Gui_8cpp">
+<area shape="rect" title="Графический интерфейс кинотеатра (Qt)." alt="" coords="879,5,973,33"/>
+<area shape="rect" href="Cinema_8hpp.html" title="Класс кинотеатра и функции для работы с БД" alt="" coords="350,157,449,184"/>
+<area shape="poly" title=" " alt="" coords="876,23,750,31,589,42,446,59,397,70,372,83,366,96,366,111,382,144,376,144,361,113,360,95,368,79,395,65,445,54,589,37,750,25,881,21"/>
+<area shape="rect" href="BookingBuilder_8hpp.html" title="Класс для создания бронирования" alt="" coords="382,81,529,109"/>
+<area shape="poly" title=" " alt="" coords="877,29,545,82,544,77,881,26"/>
+<area shape="rect" title=" " alt="" coords="553,81,643,109"/>
+<area shape="poly" title=" " alt="" coords="877,32,659,83,657,78,881,30"/>
+<area shape="rect" title=" " alt="" coords="667,81,780,109"/>
+<area shape="poly" title=" " alt="" coords="887,35,775,78,773,73,892,32"/>
+<area shape="rect" title=" " alt="" coords="804,81,923,109"/>
+<area shape="poly" title=" " alt="" coords="917,32,886,71,883,67,913,35"/>
+<area shape="rect" title=" " alt="" coords="946,81,1031,109"/>
+<area shape="poly" title=" " alt="" coords="938,31,970,70,965,69,937,36"/>
+<area shape="rect" title=" " alt="" coords="1055,81,1096,109"/>
+<area shape="poly" title=" " alt="" coords="953,31,1043,76,1038,77,953,36"/>
+<area shape="rect" title=" " alt="" coords="1120,81,1194,109"/>
+<area shape="poly" title=" " alt="" coords="967,31,1107,77,1102,77,967,36"/>
+<area shape="rect" title=" " alt="" coords="1218,81,1303,109"/>
+<area shape="poly" title=" " alt="" coords="973,28,1206,80,1200,81,973,33"/>
+<area shape="rect" title=" " alt="" coords="1328,81,1386,109"/>
+<area shape="poly" title=" " alt="" coords="973,23,1121,43,1315,80,1309,81,1120,48,973,28"/>
+<area shape="rect" href="Movie_8hpp.html" title="Класс фильма" alt="" coords="5,232,95,260"/>
+<area shape="poly" title=" " alt="" coords="348,185,111,234,109,229,350,180"/>
+<area shape="rect" href="Hall_8hpp.html" title="Класс зала кинотеатра" alt="" coords="243,232,318,260"/>
+<area shape="poly" title=" " alt="" coords="376,186,316,226,313,222,380,183"/>
+<area shape="rect" title=" " alt="" coords="315,308,377,336"/>
+<area shape="poly" title=" " alt="" coords="397,183,358,294,354,292,393,186"/>
+<area shape="rect" href="Session_8hpp.html" title="Классы сеансов (дневной, вечерний/ночной)." alt="" coords="119,232,218,260"/>
+<area shape="poly" title=" " alt="" coords="356,187,226,230,223,225,360,183"/>
+<area shape="rect" href="Booking_8hpp.html" title="Класс бронирования" alt="" coords="392,232,494,260"/>
+<area shape="poly" title=" " alt="" coords="408,182,430,219,425,219,406,187"/>
+<area shape="rect" title=" " alt="" coords="518,232,595,260"/>
+<area shape="poly" title=" " alt="" coords="428,182,518,225,513,226,427,188"/>
+<area shape="rect" title=" " alt="" coords="619,232,678,260"/>
+<area shape="poly" title=" " alt="" coords="445,182,606,231,601,232,445,188"/>
+<area shape="rect" title=" " alt="" coords="702,232,771,260"/>
+<area shape="poly" title=" " alt="" coords="449,179,689,231,685,233,449,184"/>
+<area shape="rect" title=" " alt="" coords="344,459,423,487"/>
+<area shape="poly" title=" " alt="" coords="63,258,140,327,193,370,250,409,293,432,336,453,331,453,290,437,247,414,190,374,137,331,63,263"/>
+<area shape="rect" title=" " alt="" coords="182,308,240,336"/>
+<area shape="poly" title=" " alt="" coords="79,258,171,300,167,303,79,263"/>
+<area shape="poly" title=" " alt="" coords="270,259,236,298,232,295,266,262"/>
+<area shape="rect" href="Seat_8hpp.html" title="Класс сиденья (места) в зале" alt="" coords="260,384,338,411"/>
+<area shape="poly" title=" " alt="" coords="284,258,298,369,293,367,281,262"/>
+<area shape="poly" title=" " alt="" coords="293,258,327,297,322,296,292,263"/>
+<area shape="poly" title=" " alt="" coords="315,409,360,449,354,449,313,414"/>
+<area shape="poly" title=" " alt="" coords="177,258,199,295,194,295,176,263"/>
+<area shape="poly" title=" " alt="" coords="166,258,163,296,165,316,172,334,187,351,205,365,248,385,242,386,202,369,183,355,168,337,160,317,158,296,164,262"/>
+<area shape="poly" title=" " alt="" coords="463,258,486,279,504,307,508,322,505,337,487,371,464,403,414,451,412,447,460,399,482,369,499,335,503,322,500,309,482,283,462,263"/>
+<area shape="poly" title=" " alt="" coords="400,262,257,309,255,304,404,259"/>
+<area shape="poly" title=" " alt="" coords="428,259,377,301,374,296,424,262"/>
+<area shape="rect" href="Ticket_8hpp.html" title="Класс билета" alt="" coords="402,308,490,336"/>
+<area shape="poly" title=" " alt="" coords="445,258,447,294,443,291,442,263"/>
+<area shape="poly" title=" " alt="" coords="443,335,397,447,393,443,438,337"/>
+<area shape="poly" title=" " alt="" coords="422,335,340,379,338,374,417,337"/>
+<area shape="poly" title=" " alt="" coords="447,107,420,146,416,143,443,111"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:ab81e26202d7d7ed1a98b5522c775f43d" id="r_ab81e26202d7d7ed1a98b5522c775f43d"><td class="memItemLeft" align="right" valign="top">static QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab81e26202d7d7ed1a98b5522c775f43d">timeText</a> (int minutes)</td></tr>
+<tr class="memdesc:ab81e26202d7d7ed1a98b5522c775f43d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перевод времени из минут в формат HH:mm.  <br /></td></tr>
+<tr class="memitem:aa9f560a41a241b5cd938b7ca8c6e3b12" id="r_aa9f560a41a241b5cd938b7ca8c6e3b12"><td class="memItemLeft" align="right" valign="top">static QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9f560a41a241b5cd938b7ca8c6e3b12">money</a> (double price)</td></tr>
+<tr class="memdesc:aa9f560a41a241b5cd938b7ca8c6e3b12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Форматирование цены (два знака после запятой).  <br /></td></tr>
+<tr class="memitem:a7f739ae9eb9a4d2fc698a773a4b5c597" id="r_a7f739ae9eb9a4d2fc698a773a4b5c597"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f739ae9eb9a4d2fc698a773a4b5c597">hasFreeSeats</a> (const <a class="el" href="classCinema.html">Cinema</a> &amp;cinema, const <a class="el" href="classSession.html">Session</a> &amp;session)</td></tr>
+<tr class="memdesc:a7f739ae9eb9a4d2fc698a773a4b5c597"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка наличия свободных мест на сеанс  <br /></td></tr>
+<tr class="memitem:a0d201758d207c3337f74208add4160bf" id="r_a0d201758d207c3337f74208add4160bf"><td class="memItemLeft" align="right" valign="top">static QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d201758d207c3337f74208add4160bf">sessionText</a> (const <a class="el" href="classCinema.html">Cinema</a> &amp;cinema, const <a class="el" href="classSession.html">Session</a> &amp;session)</td></tr>
+<tr class="memdesc:a0d201758d207c3337f74208add4160bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Формирование строки с информацией о сеансе  <br /></td></tr>
+<tr class="memitem:a8167a097e14b9918473eabdfa6c90c63" id="r_a8167a097e14b9918473eabdfa6c90c63"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8167a097e14b9918473eabdfa6c90c63">showSeat</a> (QTableWidgetItem *item, const <a class="el" href="classSeat.html">Seat</a> &amp;seat, bool available)</td></tr>
+<tr class="memdesc:a8167a097e14b9918473eabdfa6c90c63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображение места в таблице зала  <br /></td></tr>
+<tr class="memitem:a14564d4e663cdf0c79947840b734c032" id="r_a14564d4e663cdf0c79947840b734c032"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14564d4e663cdf0c79947840b734c032">confirmForm</a> (QDialog &amp;dialog, QFormLayout &amp;form)</td></tr>
+<tr class="memdesc:a14564d4e663cdf0c79947840b734c032"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавление кнопок подтверждения и отмены в диалоговое окно  <br /></td></tr>
+<tr class="memitem:ab3b28cbddc254aff2c6f03b53b17555d" id="r_ab3b28cbddc254aff2c6f03b53b17555d"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3b28cbddc254aff2c6f03b53b17555d">movieDialog</a> (QWidget *parent, <a class="el" href="classCinema.html">Cinema</a> &amp;cinema, int id)</td></tr>
+<tr class="memdesc:ab3b28cbddc254aff2c6f03b53b17555d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Окно добавления или изменения фильма  <br /></td></tr>
+<tr class="memitem:ae5ed6022f4218ef34f4a8e0f6bd9393d" id="r_ae5ed6022f4218ef34f4a8e0f6bd9393d"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5ed6022f4218ef34f4a8e0f6bd9393d">hallDialog</a> (QWidget *parent, <a class="el" href="classCinema.html">Cinema</a> &amp;cinema)</td></tr>
+<tr class="memdesc:ae5ed6022f4218ef34f4a8e0f6bd9393d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Окно добавления зала  <br /></td></tr>
+<tr class="memitem:a2a9a7a4fa7ea08fa62d9bcc931119742" id="r_a2a9a7a4fa7ea08fa62d9bcc931119742"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2a9a7a4fa7ea08fa62d9bcc931119742">sessionDialog</a> (QWidget *parent, <a class="el" href="classCinema.html">Cinema</a> &amp;cinema)</td></tr>
+<tr class="memdesc:a2a9a7a4fa7ea08fa62d9bcc931119742"><td class="mdescLeft">&#160;</td><td class="mdescRight">Окно добавления сеанса  <br /></td></tr>
+<tr class="memitem:a3d11fd232a283ac6662e99f4550bf27f" id="r_a3d11fd232a283ac6662e99f4550bf27f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d11fd232a283ac6662e99f4550bf27f">runGui</a> (<a class="el" href="classCinema.html">Cinema</a> &amp;cinema, QSqlDatabase &amp;db)</td></tr>
+<tr class="memdesc:a3d11fd232a283ac6662e99f4550bf27f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создание и запуск графического интерфейса  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Графический интерфейс кинотеатра (Qt). </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="a14564d4e663cdf0c79947840b734c032" name="a14564d4e663cdf0c79947840b734c032"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14564d4e663cdf0c79947840b734c032">&#9670;&#160;</a></span>confirmForm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool confirmForm </td>
+          <td>(</td>
+          <td class="paramtype">QDialog &amp;</td>          <td class="paramname"><span class="paramname"><em>dialog</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QFormLayout &amp;</td>          <td class="paramname"><span class="paramname"><em>form</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Добавление кнопок подтверждения и отмены в диалоговое окно </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если данные подтверждены, иначе false </dd></dl>
+
+</div>
+</div>
+<a id="ae5ed6022f4218ef34f4a8e0f6bd9393d" name="ae5ed6022f4218ef34f4a8e0f6bd9393d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5ed6022f4218ef34f4a8e0f6bd9393d">&#9670;&#160;</a></span>hallDialog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool hallDialog </td>
+          <td>(</td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classCinema.html">Cinema</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cinema</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Окно добавления зала </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если зал добавлен, иначе false </dd></dl>
+
+</div>
+</div>
+<a id="a7f739ae9eb9a4d2fc698a773a4b5c597" name="a7f739ae9eb9a4d2fc698a773a4b5c597"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f739ae9eb9a4d2fc698a773a4b5c597">&#9670;&#160;</a></span>hasFreeSeats()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool hasFreeSeats </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classCinema.html">Cinema</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cinema</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classSession.html">Session</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>session</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверка наличия свободных мест на сеанс </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если сеанс не отменён и есть свободные места, иначе false </dd></dl>
+
+</div>
+</div>
+<a id="aa9f560a41a241b5cd938b7ca8c6e3b12" name="aa9f560a41a241b5cd938b7ca8c6e3b12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9f560a41a241b5cd938b7ca8c6e3b12">&#9670;&#160;</a></span>money()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString money </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>price</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Форматирование цены (два знака после запятой). </p>
+
+</div>
+</div>
+<a id="ab3b28cbddc254aff2c6f03b53b17555d" name="ab3b28cbddc254aff2c6f03b53b17555d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3b28cbddc254aff2c6f03b53b17555d">&#9670;&#160;</a></span>movieDialog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool movieDialog </td>
+          <td>(</td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classCinema.html">Cinema</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cinema</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>id</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Окно добавления или изменения фильма </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>0 для добавления фильма, иначе ID фильма для изменения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если данные были изменены, иначе false </dd></dl>
+
+</div>
+</div>
+<a id="a3d11fd232a283ac6662e99f4550bf27f" name="a3d11fd232a283ac6662e99f4550bf27f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d11fd232a283ac6662e99f4550bf27f">&#9670;&#160;</a></span>runGui()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int runGui </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classCinema.html">Cinema</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cinema</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QSqlDatabase &amp;</td>          <td class="paramname"><span class="paramname"><em>db</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создание и запуск графического интерфейса </p>
+<p>Вкладки: афиша, мои бронирования, администратор. Обработка действий пользователя с помощью сигналов и лямбда-функций </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cinema</td><td>кинотеатр </td></tr>
+    <tr><td class="paramname">db</td><td>подключение к БД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>код завершения приложения </dd></dl>
+
+</div>
+</div>
+<a id="a2a9a7a4fa7ea08fa62d9bcc931119742" name="a2a9a7a4fa7ea08fa62d9bcc931119742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a9a7a4fa7ea08fa62d9bcc931119742">&#9670;&#160;</a></span>sessionDialog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool sessionDialog </td>
+          <td>(</td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classCinema.html">Cinema</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cinema</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Окно добавления сеанса </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если сеанс добавлен, иначе false </dd></dl>
+
+</div>
+</div>
+<a id="a0d201758d207c3337f74208add4160bf" name="a0d201758d207c3337f74208add4160bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d201758d207c3337f74208add4160bf">&#9670;&#160;</a></span>sessionText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString sessionText </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classCinema.html">Cinema</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cinema</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classSession.html">Session</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>session</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Формирование строки с информацией о сеансе </p>
+
+</div>
+</div>
+<a id="a8167a097e14b9918473eabdfa6c90c63" name="a8167a097e14b9918473eabdfa6c90c63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8167a097e14b9918473eabdfa6c90c63">&#9670;&#160;</a></span>showSeat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void showSeat </td>
+          <td>(</td>
+          <td class="paramtype">QTableWidgetItem *</td>          <td class="paramname"><span class="paramname"><em>item</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classSeat.html">Seat</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>seat</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>available</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Отображение места в таблице зала </p>
+<p>Цвет зависит от типа места и его доступности </p>
+
+</div>
+</div>
+<a id="ab81e26202d7d7ed1a98b5522c775f43d" name="ab81e26202d7d7ed1a98b5522c775f43d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab81e26202d7d7ed1a98b5522c775f43d">&#9670;&#160;</a></span>timeText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString timeText </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>minutes</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Перевод времени из минут в формат HH:mm. </p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="Gui_8cpp.html">Gui.cpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

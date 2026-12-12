@@ -1,0 +1,595 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Класс Movie</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classMovie.html','','classMovie-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс Movie</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Фильм  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="Movie_8hpp_source.html">Movie.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Граф связей класса Movie:</div>
+<div class="dyncontent">
+<div class="center"><img src="classMovie__coll__graph.png" border="0" usemap="#aMovie_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="aMovie_coll__map" id="aMovie_coll__map">
+<area shape="rect" title="Фильм" alt="" coords="5,5,137,435"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a8aed988923adc15888672404d306ddae" id="r_a8aed988923adc15888672404d306ddae"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8aed988923adc15888672404d306ddae">Movie</a> (int <a class="el" href="#a4265b536373191ad3dfe3057db52ae7a">id</a>, const std::string &amp;<a class="el" href="#aff8dcdc37d431094bb453b4061b69d1c">title</a>, const std::string &amp;<a class="el" href="#ac7084eecdff0936114682cfd34215831">genre</a>, int <a class="el" href="#afcbef9a4f3792b517a58ecaa21cc0753">duration</a>, int <a class="el" href="#af8220a4923dbce97854a6b68c8b2e2d9">ageRating</a>, const std::string &amp;<a class="el" href="#a63e2f7263b81644b17ed9c01b6061ef8">description</a>)</td></tr>
+<tr class="memdesc:a8aed988923adc15888672404d306ddae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор с проверкой на корректность ввода  <br /></td></tr>
+<tr class="memitem:a0461a74117a9383cdc83c4d48d604294" id="r_a0461a74117a9383cdc83c4d48d604294"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0461a74117a9383cdc83c4d48d604294">getId</a> () const</td></tr>
+<tr class="memdesc:a0461a74117a9383cdc83c4d48d604294"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геттеры для всех полей  <br /></td></tr>
+<tr class="memitem:ac444d6c3d559fa7fc8e968617dcf95bd" id="r_ac444d6c3d559fa7fc8e968617dcf95bd"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac444d6c3d559fa7fc8e968617dcf95bd">getTitle</a> () const</td></tr>
+<tr class="memdesc:ac444d6c3d559fa7fc8e968617dcf95bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">название  <br /></td></tr>
+<tr class="memitem:a4380da0101ed25d8f4831dc711344c66" id="r_a4380da0101ed25d8f4831dc711344c66"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4380da0101ed25d8f4831dc711344c66">getGenre</a> () const</td></tr>
+<tr class="memdesc:a4380da0101ed25d8f4831dc711344c66"><td class="mdescLeft">&#160;</td><td class="mdescRight">жанр  <br /></td></tr>
+<tr class="memitem:af783a5b4406ce41c79535507b1871790" id="r_af783a5b4406ce41c79535507b1871790"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af783a5b4406ce41c79535507b1871790">getDuration</a> () const</td></tr>
+<tr class="memdesc:af783a5b4406ce41c79535507b1871790"><td class="mdescLeft">&#160;</td><td class="mdescRight">продолжительность  <br /></td></tr>
+<tr class="memitem:a4ba8f21896d7a5c5b38aad66b47c18ff" id="r_a4ba8f21896d7a5c5b38aad66b47c18ff"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ba8f21896d7a5c5b38aad66b47c18ff">getAgeRating</a> () const</td></tr>
+<tr class="memdesc:a4ba8f21896d7a5c5b38aad66b47c18ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">возраст  <br /></td></tr>
+<tr class="memitem:a37e2bc4e7cab9f04a82ed7555b0a4f82" id="r_a37e2bc4e7cab9f04a82ed7555b0a4f82"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37e2bc4e7cab9f04a82ed7555b0a4f82">getDescription</a> () const</td></tr>
+<tr class="memdesc:a37e2bc4e7cab9f04a82ed7555b0a4f82"><td class="mdescLeft">&#160;</td><td class="mdescRight">описание  <br /></td></tr>
+<tr class="memitem:ad822c4d54c0afd84bba541100ba482e5" id="r_ad822c4d54c0afd84bba541100ba482e5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad822c4d54c0afd84bba541100ba482e5">setTitle</a> (const std::string &amp;<a class="el" href="#aff8dcdc37d431094bb453b4061b69d1c">title</a>)</td></tr>
+<tr class="memdesc:ad822c4d54c0afd84bba541100ba482e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сеттеры для полей с проверками на корректность ввода  <br /></td></tr>
+<tr class="memitem:a87136068f2f96ca93bd8bb32667b2242" id="r_a87136068f2f96ca93bd8bb32667b2242"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a87136068f2f96ca93bd8bb32667b2242">setGenre</a> (const std::string &amp;<a class="el" href="#ac7084eecdff0936114682cfd34215831">genre</a>)</td></tr>
+<tr class="memdesc:a87136068f2f96ca93bd8bb32667b2242"><td class="mdescLeft">&#160;</td><td class="mdescRight">изменение жанра (проверка на непустой)  <br /></td></tr>
+<tr class="memitem:a111c4e3d3c7fc1bd63d85d5b5121475a" id="r_a111c4e3d3c7fc1bd63d85d5b5121475a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a111c4e3d3c7fc1bd63d85d5b5121475a">setDuration</a> (int <a class="el" href="#afcbef9a4f3792b517a58ecaa21cc0753">duration</a>)</td></tr>
+<tr class="memdesc:a111c4e3d3c7fc1bd63d85d5b5121475a"><td class="mdescLeft">&#160;</td><td class="mdescRight">изменение продолжительности (проверка на положительное число)  <br /></td></tr>
+<tr class="memitem:a1aa63c0ef6ec4e4d7d42a675ebce71c5" id="r_a1aa63c0ef6ec4e4d7d42a675ebce71c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1aa63c0ef6ec4e4d7d42a675ebce71c5">setAgeRating</a> (int <a class="el" href="#af8220a4923dbce97854a6b68c8b2e2d9">ageRating</a>)</td></tr>
+<tr class="memdesc:a1aa63c0ef6ec4e4d7d42a675ebce71c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">изменение возрастного ограничения (проверка на положительное число)  <br /></td></tr>
+<tr class="memitem:aeda7e82886b3308eb6282f84080b6215" id="r_aeda7e82886b3308eb6282f84080b6215"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeda7e82886b3308eb6282f84080b6215">setDescription</a> (const std::string &amp;<a class="el" href="#a63e2f7263b81644b17ed9c01b6061ef8">description</a>)</td></tr>
+<tr class="memdesc:aeda7e82886b3308eb6282f84080b6215"><td class="mdescLeft">&#160;</td><td class="mdescRight">изменение описания  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a4265b536373191ad3dfe3057db52ae7a" id="r_a4265b536373191ad3dfe3057db52ae7a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4265b536373191ad3dfe3057db52ae7a">id</a></td></tr>
+<tr class="memitem:aff8dcdc37d431094bb453b4061b69d1c" id="r_aff8dcdc37d431094bb453b4061b69d1c"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff8dcdc37d431094bb453b4061b69d1c">title</a></td></tr>
+<tr class="memitem:ac7084eecdff0936114682cfd34215831" id="r_ac7084eecdff0936114682cfd34215831"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7084eecdff0936114682cfd34215831">genre</a></td></tr>
+<tr class="memitem:afcbef9a4f3792b517a58ecaa21cc0753" id="r_afcbef9a4f3792b517a58ecaa21cc0753"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afcbef9a4f3792b517a58ecaa21cc0753">duration</a></td></tr>
+<tr class="memitem:af8220a4923dbce97854a6b68c8b2e2d9" id="r_af8220a4923dbce97854a6b68c8b2e2d9"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8220a4923dbce97854a6b68c8b2e2d9">ageRating</a></td></tr>
+<tr class="memitem:a63e2f7263b81644b17ed9c01b6061ef8" id="r_a63e2f7263b81644b17ed9c01b6061ef8"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63e2f7263b81644b17ed9c01b6061ef8">description</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Друзья</h2></td></tr>
+<tr class="memitem:a14902e8e505b89a4390b16e511fc3540" id="r_a14902e8e505b89a4390b16e511fc3540"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14902e8e505b89a4390b16e511fc3540">operator&lt;&lt;</a> (std::ostream &amp;out, const <a class="el" href="classMovie.html">Movie</a> &amp;movie)</td></tr>
+<tr class="memdesc:a14902e8e505b89a4390b16e511fc3540"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вывод информации о фильме (все поля класса).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Фильм </p>
+<p>Поля: ID, название, жанр, продолжительность, возрастное ограничение, описание </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a8aed988923adc15888672404d306ddae" name="a8aed988923adc15888672404d306ddae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8aed988923adc15888672404d306ddae">&#9670;&#160;</a></span>Movie()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Movie::Movie </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>genre</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>duration</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ageRating</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>description</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор с проверкой на корректность ввода </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a4ba8f21896d7a5c5b38aad66b47c18ff" name="a4ba8f21896d7a5c5b38aad66b47c18ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ba8f21896d7a5c5b38aad66b47c18ff">&#9670;&#160;</a></span>getAgeRating()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Movie::getAgeRating </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>возраст </p>
+
+</div>
+</div>
+<a id="a37e2bc4e7cab9f04a82ed7555b0a4f82" name="a37e2bc4e7cab9f04a82ed7555b0a4f82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37e2bc4e7cab9f04a82ed7555b0a4f82">&#9670;&#160;</a></span>getDescription()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; Movie::getDescription </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>описание </p>
+
+</div>
+</div>
+<a id="af783a5b4406ce41c79535507b1871790" name="af783a5b4406ce41c79535507b1871790"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af783a5b4406ce41c79535507b1871790">&#9670;&#160;</a></span>getDuration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Movie::getDuration </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>продолжительность </p>
+
+</div>
+</div>
+<a id="a4380da0101ed25d8f4831dc711344c66" name="a4380da0101ed25d8f4831dc711344c66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4380da0101ed25d8f4831dc711344c66">&#9670;&#160;</a></span>getGenre()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; Movie::getGenre </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>жанр </p>
+
+</div>
+</div>
+<a id="a0461a74117a9383cdc83c4d48d604294" name="a0461a74117a9383cdc83c4d48d604294"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0461a74117a9383cdc83c4d48d604294">&#9670;&#160;</a></span>getId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Movie::getId </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Геттеры для всех полей </p>
+<p>ID </p>
+
+</div>
+</div>
+<a id="ac444d6c3d559fa7fc8e968617dcf95bd" name="ac444d6c3d559fa7fc8e968617dcf95bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac444d6c3d559fa7fc8e968617dcf95bd">&#9670;&#160;</a></span>getTitle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string &amp; Movie::getTitle </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>название </p>
+
+</div>
+</div>
+<a id="a1aa63c0ef6ec4e4d7d42a675ebce71c5" name="a1aa63c0ef6ec4e4d7d42a675ebce71c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1aa63c0ef6ec4e4d7d42a675ebce71c5">&#9670;&#160;</a></span>setAgeRating()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Movie::setAgeRating </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ageRating</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>изменение возрастного ограничения (проверка на положительное число) </p>
+
+</div>
+</div>
+<a id="aeda7e82886b3308eb6282f84080b6215" name="aeda7e82886b3308eb6282f84080b6215"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeda7e82886b3308eb6282f84080b6215">&#9670;&#160;</a></span>setDescription()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Movie::setDescription </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>description</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>изменение описания </p>
+
+</div>
+</div>
+<a id="a111c4e3d3c7fc1bd63d85d5b5121475a" name="a111c4e3d3c7fc1bd63d85d5b5121475a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a111c4e3d3c7fc1bd63d85d5b5121475a">&#9670;&#160;</a></span>setDuration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Movie::setDuration </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>duration</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>изменение продолжительности (проверка на положительное число) </p>
+
+</div>
+</div>
+<a id="a87136068f2f96ca93bd8bb32667b2242" name="a87136068f2f96ca93bd8bb32667b2242"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87136068f2f96ca93bd8bb32667b2242">&#9670;&#160;</a></span>setGenre()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Movie::setGenre </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>genre</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>изменение жанра (проверка на непустой) </p>
+
+</div>
+</div>
+<a id="ad822c4d54c0afd84bba541100ba482e5" name="ad822c4d54c0afd84bba541100ba482e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad822c4d54c0afd84bba541100ba482e5">&#9670;&#160;</a></span>setTitle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Movie::setTitle </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сеттеры для полей с проверками на корректность ввода </p>
+<p>изменение названия (проверка на непустое) </p>
+
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Друзья класса и относящимся к классу обозначения</h2>
+<a id="a14902e8e505b89a4390b16e511fc3540" name="a14902e8e505b89a4390b16e511fc3540"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14902e8e505b89a4390b16e511fc3540">&#9670;&#160;</a></span>operator&lt;&lt;</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::ostream &amp; operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classMovie.html">Movie</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>movie</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вывод информации о фильме (все поля класса). </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="af8220a4923dbce97854a6b68c8b2e2d9" name="af8220a4923dbce97854a6b68c8b2e2d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8220a4923dbce97854a6b68c8b2e2d9">&#9670;&#160;</a></span>ageRating</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Movie::ageRating</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a63e2f7263b81644b17ed9c01b6061ef8" name="a63e2f7263b81644b17ed9c01b6061ef8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63e2f7263b81644b17ed9c01b6061ef8">&#9670;&#160;</a></span>description</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Movie::description</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afcbef9a4f3792b517a58ecaa21cc0753" name="afcbef9a4f3792b517a58ecaa21cc0753"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcbef9a4f3792b517a58ecaa21cc0753">&#9670;&#160;</a></span>duration</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Movie::duration</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac7084eecdff0936114682cfd34215831" name="ac7084eecdff0936114682cfd34215831"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7084eecdff0936114682cfd34215831">&#9670;&#160;</a></span>genre</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Movie::genre</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4265b536373191ad3dfe3057db52ae7a" name="a4265b536373191ad3dfe3057db52ae7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4265b536373191ad3dfe3057db52ae7a">&#9670;&#160;</a></span>id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Movie::id</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aff8dcdc37d431094bb453b4061b69d1c" name="aff8dcdc37d431094bb453b4061b69d1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff8dcdc37d431094bb453b4061b69d1c">&#9670;&#160;</a></span>title</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Movie::title</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>include/<a class="el" href="Movie_8hpp_source.html">Movie.hpp</a></li>
+<li>src/<a class="el" href="Movie_8cpp.html">Movie.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="classMovie.html">Movie</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

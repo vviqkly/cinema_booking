@@ -1,0 +1,5 @@
+<map id="Ticket" name="Ticket">
+<area shape="rect" id="Node000001" title="Билет" alt="" coords="5,285,133,558"/>
+<area shape="rect" id="Node000002" href="$classSeat.html" title=" " alt="" coords="12,5,126,212"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,209,72,268,67,268,69,214"/>
+</map>

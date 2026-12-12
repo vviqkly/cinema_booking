@@ -1,0 +1,15 @@
+<map id="src/Session.cpp" name="src/Session.cpp">
+<area shape="rect" id="Node000001" title="Реализация методов класса Session, DaySession и EveningSession." alt="" coords="146,5,267,33"/>
+<area shape="rect" id="Node000002" href="$Session_8hpp.html" title="Классы сеансов (дневной, вечерний/ночной)." alt="" coords="41,81,140,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,36,126,74,122,70,187,31"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="164,81,249,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="207,31,209,66,204,64,205,36"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="272,81,335,109"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="224,31,277,71,272,72,223,36"/>
+<area shape="rect" id="Node000003" href="$Seat_8hpp.html" title="Класс сиденья (места) в зале" alt="" coords="6,157,84,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,112,63,145,59,142,83,107"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="108,157,166,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="99,107,123,143,118,144,98,112"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,232,85,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="47,183,48,217,42,216,43,187"/>
+</map>

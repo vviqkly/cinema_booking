@@ -1,0 +1,7 @@
+<map id="Session" name="Session">
+<area shape="rect" id="Node000001" title="Абстрактный класс сеанса" alt="" coords="42,5,245,547"/>
+<area shape="rect" id="Node000002" href="$classDaySession.html" title="Дневной сеанс" alt="" coords="5,595,127,689"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,559,79,596,74,594,82,564"/>
+<area shape="rect" id="Node000003" href="$classEveningSession.html" title="Вечерний (ночной) сеанс" alt="" coords="152,595,293,689"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="207,559,215,596,210,594,204,564"/>
+</map>

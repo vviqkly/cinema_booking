@@ -1,0 +1,218 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Исходный файл include/Cinema.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('Cinema_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Cinema.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Cinema_8hpp.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="Movie_8hpp.html">Movie.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="Hall_8hpp.html">Hall.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="Session_8hpp.html">Session.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="Booking_8hpp.html">Booking.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;memory&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="Cinema_8hpp.html#ae6b081223cd5fa68e6d90fbe9f3c4397">   15</a></span><span class="keyword">using </span><a class="code hl_typedef" href="Cinema_8hpp.html#ae6b081223cd5fa68e6d90fbe9f3c4397">SeatSelection</a> = std::pair&lt;Seat, TicketType&gt;; </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">class </span>QSqlDatabase;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span></div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classCinema.html">   23</a></span><span class="keyword">class </span><a class="code hl_class" href="classCinema.html">Cinema</a></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>{</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classCinema.html#a68a004ebe1c4d487c23971e2bfd3bb44">   26</a></span>    std::vector&lt;Movie&gt; <a class="code hl_variable" href="classCinema.html#a68a004ebe1c4d487c23971e2bfd3bb44">movies</a>;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classCinema.html#a1121a7bc6024a4ecaede89de595505cd">   27</a></span>    std::vector&lt;Hall&gt; <a class="code hl_variable" href="classCinema.html#a1121a7bc6024a4ecaede89de595505cd">halls</a>;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classCinema.html#a51d218544c6ab1974fc625c11ed19879">   28</a></span>    std::vector&lt;std::unique_ptr&lt;Session&gt;&gt; <a class="code hl_variable" href="classCinema.html#a51d218544c6ab1974fc625c11ed19879">sessions</a>; </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classCinema.html#a8969c207e3789b1a4d59a2a1a93b0f73">   29</a></span>    std::vector&lt;Booking&gt; <a class="code hl_variable" href="classCinema.html#a8969c207e3789b1a4d59a2a1a93b0f73">bookings</a>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classCinema.html#a8fe44dc06de6779b77a1bc7e21baf420">   34</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classCinema.html#a8fe44dc06de6779b77a1bc7e21baf420">nextMovieId</a> = 1;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classCinema.html#addae22222fd03f54c05008852ebd313c">   35</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classCinema.html#addae22222fd03f54c05008852ebd313c">nextHallId</a> = 1;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classCinema.html#a41668e409d39f837f93e3a89d47c0e7b">   36</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classCinema.html#a41668e409d39f837f93e3a89d47c0e7b">nextSessionId</a> = 1;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classCinema.html#a0f995dfde3e836a0176dc3eb58efa2e7">   37</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classCinema.html#a0f995dfde3e836a0176dc3eb58efa2e7">nextBookingId</a> = 1;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classCinema.html#a5dfb0518778a80d94d37f356d408b679">   38</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classCinema.html#a5dfb0518778a80d94d37f356d408b679">nextTicketId</a> = 1;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keyword">static</span> std::size_t <a class="code hl_function" href="classCinema.html#a83fd77a4d01727726f6875daabd68536">findIndexById</a>(<span class="keyword">const</span> std::vector&lt;T&gt;&amp; objects, <span class="keywordtype">int</span> <span class="keywordtype">id</span>);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keyword">friend</span> <span class="keywordtype">void</span> <a class="code hl_friend" href="classCinema.html#a85a091c239931fb90e0b1093895df260">loadDatabase</a>(<a class="code hl_class" href="classCinema.html">Cinema</a>&amp; cinema, QSqlDatabase&amp; db); </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classCinema.html#ade152f60ffebabfb0cc233081fdda977">addMovie</a>(<span class="keyword">const</span> std::string&amp; title, <span class="keyword">const</span> std::string&amp; genre, <span class="keywordtype">int</span> duration, <span class="keywordtype">int</span> ageRating, <span class="keyword">const</span> std::string&amp; description);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCinema.html#afe60a7865a8b28859dd510595563869a">updateMovie</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>, <span class="keyword">const</span> std::string&amp; title, <span class="keyword">const</span> std::string&amp; genre, <span class="keywordtype">int</span> duration, <span class="keywordtype">int</span> ageRating, <span class="keyword">const</span> std::string&amp; description);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCinema.html#adb2fd4246a9d109cad7705dbf3983ab4">removeMovie</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="keyword">const</span> <a class="code hl_class" href="classMovie.html">Movie</a>&amp; <a class="code hl_function" href="classCinema.html#a752f5567d3c10a51999c9408930960a7">findMovie</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <span class="keyword">const</span> std::vector&lt;Movie&gt;&amp; <a class="code hl_function" href="classCinema.html#a4eb4e5df4222eaea3d1b10576012e531">getMovies</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classCinema.html#a638328ecd82ab344b7fcd7b94ce0bc47">addHall</a>(<span class="keyword">const</span> std::string&amp; name, <span class="keywordtype">int</span> rows, <span class="keywordtype">int</span> seatsPerRow, <span class="keywordtype">int</span> vipRows);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keyword">const</span> <a class="code hl_class" href="classHall.html">Hall</a>&amp; <a class="code hl_function" href="classCinema.html#a89a520d10b9bbf1d78f5029af785fe5e">findHall</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keyword">const</span> std::vector&lt;Hall&gt;&amp; <a class="code hl_function" href="classCinema.html#a9e2f7c065a691189d456f792ec05d334">getHalls</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classCinema.html#a6ec4d90f94078dca37da195d7f749560">addSession</a>(<span class="keywordtype">int</span> movieId, <span class="keywordtype">int</span> hallId, <span class="keyword">const</span> std::string&amp; date, <span class="keywordtype">int</span> startTime, <span class="keywordtype">double</span> standardPrice = 500.0, <span class="keywordtype">double</span> vipPrice = 800.0);</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCinema.html#aa1dfbcc6803fd2469de5103e525d2881">cancelSession</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keyword">const</span> <a class="code hl_class" href="classSession.html">Session</a>&amp; <a class="code hl_function" href="classCinema.html#a81731f46e80189cdd55f4e45b484b515">findSession</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    std::vector&lt;const Session*&gt; <a class="code hl_function" href="classCinema.html#a1b3b0a4e2efb896c8fa68bb8a5889eaf">getSessions</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    std::vector&lt;const Session*&gt; <a class="code hl_function" href="classCinema.html#a6eb67f68d6af6049d24863275218573c">getSessionsByMovie</a>(<span class="keywordtype">int</span> movieId) <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    std::vector&lt;const Session*&gt; <a class="code hl_function" href="classCinema.html#a217bd9fb0f788955d8cc819f0d16b268">getSessionsByDate</a>(<span class="keyword">const</span> std::string&amp; date) <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classCinema.html#afd05c35cc47a37bd7a9536c88743a6a1">isSeatAvailable</a>(<span class="keywordtype">int</span> sessionId, <span class="keywordtype">int</span> row, <span class="keywordtype">int</span> number) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    std::vector&lt;Seat&gt; <a class="code hl_function" href="classCinema.html#aac27579429fd63c06090d9afaeef7500">getBookedSeats</a>(<span class="keywordtype">int</span> sessionId) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classCinema.html#a326f3bc3964e1afe7afead64cc74285b">createBooking</a>(<span class="keyword">const</span> std::string&amp; customerName, <span class="keywordtype">int</span> sessionId, <span class="keyword">const</span> std::vector&lt;SeatSelection&gt;&amp; selections);</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCinema.html#ac01dc84d8587deb866c9c3745c58782e">cancelBooking</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>);</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keyword">const</span> <a class="code hl_class" href="classBooking.html">Booking</a>&amp; <a class="code hl_function" href="classCinema.html#ae17e945bc8564f014a3a5db98c611086">findBooking</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    <span class="keyword">const</span> std::vector&lt;Booking&gt;&amp; <a class="code hl_function" href="classCinema.html#a8f4a432e92652031c7a9e18844a040f5">getBookings</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="classCinema.html#a2c1dd086b4ebfa0b583065f8ee8049ee">calculatePrice</a>(<span class="keywordtype">int</span> sessionId, <span class="keywordtype">int</span> row, <span class="keywordtype">int</span> number, <a class="code hl_enumeration" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a> type) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>};</div>
+</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span> </div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><span class="comment">//</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>QSqlDatabase <a class="code hl_function" href="Cinema_8hpp.html#af76d61db097c87f1d15d76c3a07620ae">openDatabase</a>(<span class="keyword">const</span> std::string&amp; filename, <span class="keyword">const</span> std::string&amp; connectionName);</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="keywordtype">void</span> <a class="code hl_function" href="Cinema_8hpp.html#a9e0569a9933451ef91f99a0752f9d53b">saveDatabase</a>(<span class="keyword">const</span> <a class="code hl_class" href="classCinema.html">Cinema</a>&amp; cinema, QSqlDatabase&amp; db);</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><span class="keywordtype">void</span> <a class="code hl_function" href="Cinema_8hpp.html#a85a091c239931fb90e0b1093895df260">loadDatabase</a>(<a class="code hl_class" href="classCinema.html">Cinema</a>&amp; cinema, QSqlDatabase&amp; db);</div>
+<div class="ttc" id="aBooking_8hpp_html"><div class="ttname"><a href="Booking_8hpp.html">Booking.hpp</a></div><div class="ttdoc">Класс бронирования</div></div>
+<div class="ttc" id="aCinema_8hpp_html_a85a091c239931fb90e0b1093895df260"><div class="ttname"><a href="Cinema_8hpp.html#a85a091c239931fb90e0b1093895df260">loadDatabase</a></div><div class="ttdeci">void loadDatabase(Cinema &amp;cinema, QSqlDatabase &amp;db)</div><div class="ttdoc">Загрузка данных из БД</div><div class="ttdef"><b>Определения</b> Database.cpp:218</div></div>
+<div class="ttc" id="aCinema_8hpp_html_a9e0569a9933451ef91f99a0752f9d53b"><div class="ttname"><a href="Cinema_8hpp.html#a9e0569a9933451ef91f99a0752f9d53b">saveDatabase</a></div><div class="ttdeci">void saveDatabase(const Cinema &amp;cinema, QSqlDatabase &amp;db)</div><div class="ttdoc">Сохранение данных кинотеатра в БД</div><div class="ttdef"><b>Определения</b> Database.cpp:113</div></div>
+<div class="ttc" id="aCinema_8hpp_html_ae6b081223cd5fa68e6d90fbe9f3c4397"><div class="ttname"><a href="Cinema_8hpp.html#ae6b081223cd5fa68e6d90fbe9f3c4397">SeatSelection</a></div><div class="ttdeci">std::pair&lt; Seat, TicketType &gt; SeatSelection</div><div class="ttdoc">выбранное место и тип билета</div><div class="ttdef"><b>Определения</b> Cinema.hpp:15</div></div>
+<div class="ttc" id="aCinema_8hpp_html_af76d61db097c87f1d15d76c3a07620ae"><div class="ttname"><a href="Cinema_8hpp.html#af76d61db097c87f1d15d76c3a07620ae">openDatabase</a></div><div class="ttdeci">QSqlDatabase openDatabase(const std::string &amp;filename, const std::string &amp;connectionName)</div><div class="ttdoc">Открытие БД и создание таблиц при их отсутствии</div><div class="ttdef"><b>Определения</b> Database.cpp:97</div></div>
+<div class="ttc" id="aHall_8hpp_html"><div class="ttname"><a href="Hall_8hpp.html">Hall.hpp</a></div><div class="ttdoc">Класс зала кинотеатра</div></div>
+<div class="ttc" id="aMovie_8hpp_html"><div class="ttname"><a href="Movie_8hpp.html">Movie.hpp</a></div><div class="ttdoc">Класс фильма</div></div>
+<div class="ttc" id="aSession_8hpp_html"><div class="ttname"><a href="Session_8hpp.html">Session.hpp</a></div><div class="ttdoc">Классы сеансов (дневной, вечерний/ночной).</div></div>
+<div class="ttc" id="aTicket_8hpp_html_a4c0ab886570eedf7c4ab55ac06a3ce40"><div class="ttname"><a href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a></div><div class="ttdeci">TicketType</div><div class="ttdoc">Тип билета</div><div class="ttdef"><b>Определения</b> Ticket.hpp:13</div></div>
+<div class="ttc" id="aclassBooking_html"><div class="ttname"><a href="classBooking.html">Booking</a></div><div class="ttdoc">Бронирование</div><div class="ttdef"><b>Определения</b> Booking.hpp:25</div></div>
+<div class="ttc" id="aclassCinema_html"><div class="ttname"><a href="classCinema.html">Cinema</a></div><div class="ttdoc">Кинотеатр</div><div class="ttdef"><b>Определения</b> Cinema.hpp:24</div></div>
+<div class="ttc" id="aclassCinema_html_a0f995dfde3e836a0176dc3eb58efa2e7"><div class="ttname"><a href="classCinema.html#a0f995dfde3e836a0176dc3eb58efa2e7">Cinema::nextBookingId</a></div><div class="ttdeci">int nextBookingId</div><div class="ttdef"><b>Определения</b> Cinema.hpp:37</div></div>
+<div class="ttc" id="aclassCinema_html_a1121a7bc6024a4ecaede89de595505cd"><div class="ttname"><a href="classCinema.html#a1121a7bc6024a4ecaede89de595505cd">Cinema::halls</a></div><div class="ttdeci">std::vector&lt; Hall &gt; halls</div><div class="ttdef"><b>Определения</b> Cinema.hpp:27</div></div>
+<div class="ttc" id="aclassCinema_html_a1b3b0a4e2efb896c8fa68bb8a5889eaf"><div class="ttname"><a href="classCinema.html#a1b3b0a4e2efb896c8fa68bb8a5889eaf">Cinema::getSessions</a></div><div class="ttdeci">std::vector&lt; const Session * &gt; getSessions() const</div><div class="ttdoc">вектор указателей на все сеансы</div><div class="ttdef"><b>Определения</b> Cinema.cpp:148</div></div>
+<div class="ttc" id="aclassCinema_html_a217bd9fb0f788955d8cc819f0d16b268"><div class="ttname"><a href="classCinema.html#a217bd9fb0f788955d8cc819f0d16b268">Cinema::getSessionsByDate</a></div><div class="ttdeci">std::vector&lt; const Session * &gt; getSessionsByDate(const std::string &amp;date) const</div><div class="ttdoc">сеансы по дате</div><div class="ttdef"><b>Определения</b> Cinema.cpp:175</div></div>
+<div class="ttc" id="aclassCinema_html_a2c1dd086b4ebfa0b583065f8ee8049ee"><div class="ttname"><a href="classCinema.html#a2c1dd086b4ebfa0b583065f8ee8049ee">Cinema::calculatePrice</a></div><div class="ttdeci">double calculatePrice(int sessionId, int row, int number, TicketType type) const</div><div class="ttdoc">Расчёт стоимости билета</div><div class="ttdef"><b>Определения</b> Cinema.cpp:238</div></div>
+<div class="ttc" id="aclassCinema_html_a326f3bc3964e1afe7afead64cc74285b"><div class="ttname"><a href="classCinema.html#a326f3bc3964e1afe7afead64cc74285b">Cinema::createBooking</a></div><div class="ttdeci">int createBooking(const std::string &amp;customerName, int sessionId, const std::vector&lt; SeatSelection &gt; &amp;selections)</div><div class="ttdoc">Создание бронирования</div><div class="ttdef"><b>Определения</b> Cinema.cpp:249</div></div>
+<div class="ttc" id="aclassCinema_html_a41668e409d39f837f93e3a89d47c0e7b"><div class="ttname"><a href="classCinema.html#a41668e409d39f837f93e3a89d47c0e7b">Cinema::nextSessionId</a></div><div class="ttdeci">int nextSessionId</div><div class="ttdef"><b>Определения</b> Cinema.hpp:36</div></div>
+<div class="ttc" id="aclassCinema_html_a4eb4e5df4222eaea3d1b10576012e531"><div class="ttname"><a href="classCinema.html#a4eb4e5df4222eaea3d1b10576012e531">Cinema::getMovies</a></div><div class="ttdeci">const std::vector&lt; Movie &gt; &amp; getMovies() const</div><div class="ttdoc">вектор фильмов</div><div class="ttdef"><b>Определения</b> Cinema.cpp:62</div></div>
+<div class="ttc" id="aclassCinema_html_a51d218544c6ab1974fc625c11ed19879"><div class="ttname"><a href="classCinema.html#a51d218544c6ab1974fc625c11ed19879">Cinema::sessions</a></div><div class="ttdeci">std::vector&lt; std::unique_ptr&lt; Session &gt; &gt; sessions</div><div class="ttdoc">вектор указателей на сеансы (дневные и вечерние)</div><div class="ttdef"><b>Определения</b> Cinema.hpp:28</div></div>
+<div class="ttc" id="aclassCinema_html_a5dfb0518778a80d94d37f356d408b679"><div class="ttname"><a href="classCinema.html#a5dfb0518778a80d94d37f356d408b679">Cinema::nextTicketId</a></div><div class="ttdeci">int nextTicketId</div><div class="ttdef"><b>Определения</b> Cinema.hpp:38</div></div>
+<div class="ttc" id="aclassCinema_html_a638328ecd82ab344b7fcd7b94ce0bc47"><div class="ttname"><a href="classCinema.html#a638328ecd82ab344b7fcd7b94ce0bc47">Cinema::addHall</a></div><div class="ttdeci">int addHall(const std::string &amp;name, int rows, int seatsPerRow, int vipRows)</div><div class="ttdoc">Добавление зала</div><div class="ttdef"><b>Определения</b> Cinema.cpp:68</div></div>
+<div class="ttc" id="aclassCinema_html_a68a004ebe1c4d487c23971e2bfd3bb44"><div class="ttname"><a href="classCinema.html#a68a004ebe1c4d487c23971e2bfd3bb44">Cinema::movies</a></div><div class="ttdeci">std::vector&lt; Movie &gt; movies</div><div class="ttdef"><b>Определения</b> Cinema.hpp:26</div></div>
+<div class="ttc" id="aclassCinema_html_a6eb67f68d6af6049d24863275218573c"><div class="ttname"><a href="classCinema.html#a6eb67f68d6af6049d24863275218573c">Cinema::getSessionsByMovie</a></div><div class="ttdeci">std::vector&lt; const Session * &gt; getSessionsByMovie(int movieId) const</div><div class="ttdoc">сеансы по ID фильма</div><div class="ttdef"><b>Определения</b> Cinema.cpp:160</div></div>
+<div class="ttc" id="aclassCinema_html_a6ec4d90f94078dca37da195d7f749560"><div class="ttname"><a href="classCinema.html#a6ec4d90f94078dca37da195d7f749560">Cinema::addSession</a></div><div class="ttdeci">int addSession(int movieId, int hallId, const std::string &amp;date, int startTime, double standardPrice=500.0, double vipPrice=800.0)</div><div class="ttdoc">Добавление сеанса</div><div class="ttdef"><b>Определения</b> Cinema.cpp:85</div></div>
+<div class="ttc" id="aclassCinema_html_a752f5567d3c10a51999c9408930960a7"><div class="ttname"><a href="classCinema.html#a752f5567d3c10a51999c9408930960a7">Cinema::findMovie</a></div><div class="ttdeci">const Movie &amp; findMovie(int id) const</div><div class="ttdoc">Поиск фильма по ID.</div><div class="ttdef"><b>Определения</b> Cinema.cpp:57</div></div>
+<div class="ttc" id="aclassCinema_html_a81731f46e80189cdd55f4e45b484b515"><div class="ttname"><a href="classCinema.html#a81731f46e80189cdd55f4e45b484b515">Cinema::findSession</a></div><div class="ttdeci">const Session &amp; findSession(int id) const</div><div class="ttdoc">Поиск сеанса по ID.</div><div class="ttdef"><b>Определения</b> Cinema.cpp:135</div></div>
+<div class="ttc" id="aclassCinema_html_a83fd77a4d01727726f6875daabd68536"><div class="ttname"><a href="classCinema.html#a83fd77a4d01727726f6875daabd68536">Cinema::findIndexById</a></div><div class="ttdeci">static std::size_t findIndexById(const std::vector&lt; T &gt; &amp;objects, int id)</div><div class="ttdoc">Шаблонная функция поиска индекса объекта в векторе по ID.</div><div class="ttdef"><b>Определения</b> Cinema.cpp:11</div></div>
+<div class="ttc" id="aclassCinema_html_a85a091c239931fb90e0b1093895df260"><div class="ttname"><a href="classCinema.html#a85a091c239931fb90e0b1093895df260">Cinema::loadDatabase</a></div><div class="ttdeci">friend void loadDatabase(Cinema &amp;cinema, QSqlDatabase &amp;db)</div><div class="ttdoc">загрузка данных с доступом к закрытым полям класса</div><div class="ttdef"><b>Определения</b> Database.cpp:218</div></div>
+<div class="ttc" id="aclassCinema_html_a8969c207e3789b1a4d59a2a1a93b0f73"><div class="ttname"><a href="classCinema.html#a8969c207e3789b1a4d59a2a1a93b0f73">Cinema::bookings</a></div><div class="ttdeci">std::vector&lt; Booking &gt; bookings</div><div class="ttdef"><b>Определения</b> Cinema.hpp:29</div></div>
+<div class="ttc" id="aclassCinema_html_a89a520d10b9bbf1d78f5029af785fe5e"><div class="ttname"><a href="classCinema.html#a89a520d10b9bbf1d78f5029af785fe5e">Cinema::findHall</a></div><div class="ttdeci">const Hall &amp; findHall(int id) const</div><div class="ttdoc">Поиск зала по ID.</div><div class="ttdef"><b>Определения</b> Cinema.cpp:74</div></div>
+<div class="ttc" id="aclassCinema_html_a8f4a432e92652031c7a9e18844a040f5"><div class="ttname"><a href="classCinema.html#a8f4a432e92652031c7a9e18844a040f5">Cinema::getBookings</a></div><div class="ttdeci">const std::vector&lt; Booking &gt; &amp; getBookings() const</div><div class="ttdoc">вектор бронирований</div><div class="ttdef"><b>Определения</b> Cinema.cpp:296</div></div>
+<div class="ttc" id="aclassCinema_html_a8fe44dc06de6779b77a1bc7e21baf420"><div class="ttname"><a href="classCinema.html#a8fe44dc06de6779b77a1bc7e21baf420">Cinema::nextMovieId</a></div><div class="ttdeci">int nextMovieId</div><div class="ttdoc">Счётчики для выдачи ID новым объектам</div><div class="ttdef"><b>Определения</b> Cinema.hpp:34</div></div>
+<div class="ttc" id="aclassCinema_html_a9e2f7c065a691189d456f792ec05d334"><div class="ttname"><a href="classCinema.html#a9e2f7c065a691189d456f792ec05d334">Cinema::getHalls</a></div><div class="ttdeci">const std::vector&lt; Hall &gt; &amp; getHalls() const</div><div class="ttdoc">вектор залов</div><div class="ttdef"><b>Определения</b> Cinema.cpp:79</div></div>
+<div class="ttc" id="aclassCinema_html_aa1dfbcc6803fd2469de5103e525d2881"><div class="ttname"><a href="classCinema.html#aa1dfbcc6803fd2469de5103e525d2881">Cinema::cancelSession</a></div><div class="ttdeci">void cancelSession(int id)</div><div class="ttdoc">Отмена сеанса и всех активных бронирований на него</div><div class="ttdef"><b>Определения</b> Cinema.cpp:114</div></div>
+<div class="ttc" id="aclassCinema_html_aac27579429fd63c06090d9afaeef7500"><div class="ttname"><a href="classCinema.html#aac27579429fd63c06090d9afaeef7500">Cinema::getBookedSeats</a></div><div class="ttdeci">std::vector&lt; Seat &gt; getBookedSeats(int sessionId) const</div><div class="ttdoc">Получение занятых мест на сеанс (только активные бронирования).</div><div class="ttdef"><b>Определения</b> Cinema.cpp:216</div></div>
+<div class="ttc" id="aclassCinema_html_ac01dc84d8587deb866c9c3745c58782e"><div class="ttname"><a href="classCinema.html#ac01dc84d8587deb866c9c3745c58782e">Cinema::cancelBooking</a></div><div class="ttdeci">void cancelBooking(int id)</div><div class="ttdoc">Отмена бронирования по ID.</div><div class="ttdef"><b>Определения</b> Cinema.cpp:285</div></div>
+<div class="ttc" id="aclassCinema_html_adb2fd4246a9d109cad7705dbf3983ab4"><div class="ttname"><a href="classCinema.html#adb2fd4246a9d109cad7705dbf3983ab4">Cinema::removeMovie</a></div><div class="ttdeci">void removeMovie(int id)</div><div class="ttdoc">Удаление фильма</div><div class="ttdef"><b>Определения</b> Cinema.cpp:43</div></div>
+<div class="ttc" id="aclassCinema_html_addae22222fd03f54c05008852ebd313c"><div class="ttname"><a href="classCinema.html#addae22222fd03f54c05008852ebd313c">Cinema::nextHallId</a></div><div class="ttdeci">int nextHallId</div><div class="ttdef"><b>Определения</b> Cinema.hpp:35</div></div>
+<div class="ttc" id="aclassCinema_html_ade152f60ffebabfb0cc233081fdda977"><div class="ttname"><a href="classCinema.html#ade152f60ffebabfb0cc233081fdda977">Cinema::addMovie</a></div><div class="ttdeci">int addMovie(const std::string &amp;title, const std::string &amp;genre, int duration, int ageRating, const std::string &amp;description)</div><div class="ttdoc">Добавление фильма</div><div class="ttdef"><b>Определения</b> Cinema.cpp:21</div></div>
+<div class="ttc" id="aclassCinema_html_ae17e945bc8564f014a3a5db98c611086"><div class="ttname"><a href="classCinema.html#ae17e945bc8564f014a3a5db98c611086">Cinema::findBooking</a></div><div class="ttdeci">const Booking &amp; findBooking(int id) const</div><div class="ttdoc">Поиск бронирования по ID.</div><div class="ttdef"><b>Определения</b> Cinema.cpp:291</div></div>
+<div class="ttc" id="aclassCinema_html_afd05c35cc47a37bd7a9536c88743a6a1"><div class="ttname"><a href="classCinema.html#afd05c35cc47a37bd7a9536c88743a6a1">Cinema::isSeatAvailable</a></div><div class="ttdeci">bool isSeatAvailable(int sessionId, int row, int number) const</div><div class="ttdoc">Проверка доступности места на сеанс</div><div class="ttdef"><b>Определения</b> Cinema.cpp:191</div></div>
+<div class="ttc" id="aclassCinema_html_afe60a7865a8b28859dd510595563869a"><div class="ttname"><a href="classCinema.html#afe60a7865a8b28859dd510595563869a">Cinema::updateMovie</a></div><div class="ttdeci">void updateMovie(int id, const std::string &amp;title, const std::string &amp;genre, int duration, int ageRating, const std::string &amp;description)</div><div class="ttdoc">Изменение информации о фильме</div><div class="ttdef"><b>Определения</b> Cinema.cpp:27</div></div>
+<div class="ttc" id="aclassHall_html"><div class="ttname"><a href="classHall.html">Hall</a></div><div class="ttdoc">Кинозал</div><div class="ttdef"><b>Определения</b> Hall.hpp:15</div></div>
+<div class="ttc" id="aclassMovie_html"><div class="ttname"><a href="classMovie.html">Movie</a></div><div class="ttdoc">Фильм</div><div class="ttdef"><b>Определения</b> Movie.hpp:14</div></div>
+<div class="ttc" id="aclassSession_html"><div class="ttname"><a href="classSession.html">Session</a></div><div class="ttdoc">Абстрактный класс сеанса</div><div class="ttdef"><b>Определения</b> Session.hpp:14</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="Cinema_8hpp.html">Cinema.hpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Исходный файл include/Session.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('Session_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Session.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Session_8hpp.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="Seat_8hpp.html">Seat.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span></div>
+<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="classSession.html">   13</a></span><span class="keyword">class </span><a class="code hl_function" href="classSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session</a></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="classSession.html#a40fe33141283136858bf8f11b6f5cc46">   16</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a40fe33141283136858bf8f11b6f5cc46">id</a>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classSession.html#a67e3d6f21936f54af9e4991630cf42a8">   17</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a67e3d6f21936f54af9e4991630cf42a8">movieId</a>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classSession.html#a32d74984344e32b454cae59004868c34">   18</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a32d74984344e32b454cae59004868c34">hallId</a>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classSession.html#ac48c1ea7194144aa4939260b485d88dc">   19</a></span>    std::string <a class="code hl_variable" href="classSession.html#ac48c1ea7194144aa4939260b485d88dc">date</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classSession.html#a839e604d41847481bb7e84e99d0c3e57">   20</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a839e604d41847481bb7e84e99d0c3e57">startTime</a>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classSession.html#a7f3c97bf693006320a3074a7d21d566d">   21</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a7f3c97bf693006320a3074a7d21d566d">duration</a>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classSession.html#a22c2d37310156e038316ba7bcbcb8171">   22</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="classSession.html#a22c2d37310156e038316ba7bcbcb8171">standardPrice</a>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classSession.html#a300a45db61f2d736cd2f362f49ca85cb">   23</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="classSession.html#a300a45db61f2d736cd2f362f49ca85cb">vipPrice</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classSession.html#aa0b68776d4ebd911a9541df7bf72e258">   25</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classSession.html#aa0b68776d4ebd911a9541df7bf72e258">cancelled</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classSession.html#a645a542c6fde6f77489899bfebf26d29">dateToDays</a>(<span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classSession.html#ac48c1ea7194144aa4939260b485d88dc">date</a>);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="classSession.html#aed2a3dabca102ac6641e4f410d7a9907">getPriceWithoutMultiplier</a>(<a class="code hl_enumeration" href="Seat_8hpp.html#a476531b8b779ebb4a8672ef5b44a4de2">SeatType</a> type) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_function" href="classSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>, <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a67e3d6f21936f54af9e4991630cf42a8">movieId</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a32d74984344e32b454cae59004868c34">hallId</a>, <span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classSession.html#ac48c1ea7194144aa4939260b485d88dc">date</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a839e604d41847481bb7e84e99d0c3e57">startTime</a>, </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a7f3c97bf693006320a3074a7d21d566d">duration</a>, <span class="keywordtype">double</span> <a class="code hl_variable" href="classSession.html#a22c2d37310156e038316ba7bcbcb8171">standardPrice</a> = 500.0, <span class="keywordtype">double</span> <a class="code hl_variable" href="classSession.html#a300a45db61f2d736cd2f362f49ca85cb">vipPrice</a> = 800.0);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classSession.html#a7cc41ca6f056ce6224c2bcbb0b8ec9cf">   45</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classSession.html#a7cc41ca6f056ce6224c2bcbb0b8ec9cf">~Session</a>() = <span class="keywordflow">default</span>; </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classSession.html#a1a9232e627b902f1ea1701f92423fddb">getId</a>() <span class="keyword">const</span>;  </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classSession.html#a2d74c1d902c39db813ae241c7da0cb77">getMovieId</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classSession.html#a626c38f1eaf48595123ca9f081d0eacf">getHallId</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classSession.html#a71b9df2de1483a92680ff1cd4a3d21af">getDate</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classSession.html#aa4d80cc003bcbb43c5a941625ae0f66c">getStartTime</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classSession.html#aa2b3cc85de98fc8a387c398cbcf3bcd8">getEndTime</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classSession.html#a00c3d425bca7fb974cc02b255a1f4768">getEndDayOffset</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classSession.html#a3dbb708d46355ab8e508e4b4ed1fd61f">getDuration</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="classSession.html#aa4570b069c5c0abedbf8745d37117314">getStandardPrice</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="classSession.html#a936bcd7d5536dce9ab7ddf9bfe46c6da">getVipPrice</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="classSession.html#ad96cb2f66fb9c2812b736af0f69ef69b">   67</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">double</span> <a class="code hl_function" href="classSession.html#ad96cb2f66fb9c2812b736af0f69ef69b">getBasePrice</a>(<a class="code hl_enumeration" href="Seat_8hpp.html#a476531b8b779ebb4a8672ef5b44a4de2">SeatType</a> type) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classSession.html#a833d3c34159741f83ad9b7a4f372529e">overlapsWith</a>(<span class="keyword">const</span> <a class="code hl_function" href="classSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classSession.html#a032f6dcead383d96019c126b7884da50">isEveningTime</a>(<span class="keywordtype">int</span> <a class="code hl_variable" href="classSession.html#a839e604d41847481bb7e84e99d0c3e57">startTime</a>);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classSession.html#a8b78fa4eb8d9d7626bba4c952d8ac1be">isCancelled</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classSession.html#aa6bf46a675f61424635ed4477060a01f">cancel</a>(); </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>};</div>
+</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span></div>
+<div class="foldopen" id="foldopen00091" data-start="{" data-end="};">
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="classDaySession.html">   91</a></span><span class="keyword">class </span><a class="code hl_class" href="classDaySession.html">DaySession</a> : <span class="keyword">public</span> <a class="code hl_function" href="classDaySession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session</a></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>{</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keyword">using </span><a class="code hl_function" href="classSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session::Session</a>;</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="classDaySession.html#a983c6370c9cabce2b41390bd7d16e59f">getBasePrice</a>(<a class="code hl_enumeration" href="Seat_8hpp.html#a476531b8b779ebb4a8672ef5b44a4de2">SeatType</a> type) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>};</div>
+</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span></div>
+<div class="foldopen" id="foldopen00102" data-start="{" data-end="};">
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classEveningSession.html">  102</a></span><span class="keyword">class </span><a class="code hl_class" href="classEveningSession.html">EveningSession</a> : <span class="keyword">public</span> <a class="code hl_function" href="classEveningSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session</a></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>{</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="classEveningSession.html#a810f401e9355942e0286708aae66047b">  105</a></span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="classEveningSession.html#a810f401e9355942e0286708aae66047b">eveningMultiplier</a>; </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    <span class="keyword">using </span><a class="code hl_function" href="classSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session::Session</a>;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="classEveningSession.html#a61d26b3a2d3a77f42faa43b64ab89d1a">getBasePrice</a>(<a class="code hl_enumeration" href="Seat_8hpp.html#a476531b8b779ebb4a8672ef5b44a4de2">SeatType</a> type) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>};</div>
+</div>
+<div class="ttc" id="aSeat_8hpp_html"><div class="ttname"><a href="Seat_8hpp.html">Seat.hpp</a></div><div class="ttdoc">Класс сиденья (места) в зале</div></div>
+<div class="ttc" id="aSeat_8hpp_html_a476531b8b779ebb4a8672ef5b44a4de2"><div class="ttname"><a href="Seat_8hpp.html#a476531b8b779ebb4a8672ef5b44a4de2">SeatType</a></div><div class="ttdeci">SeatType</div><div class="ttdoc">Тип места</div><div class="ttdef"><b>Определения</b> Seat.hpp:12</div></div>
+<div class="ttc" id="aclassDaySession_html"><div class="ttname"><a href="classDaySession.html">DaySession</a></div><div class="ttdoc">Дневной сеанс</div><div class="ttdef"><b>Определения</b> Session.hpp:92</div></div>
+<div class="ttc" id="aclassDaySession_html_a41f2d17cec2dc8559a4a7f15cd1fcfa8"><div class="ttname"><a href="classDaySession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">DaySession::Session</a></div><div class="ttdeci">Session(int id, int movieId, int hallId, const std::string &amp;date, int startTime, int duration, double standardPrice=500.0, double vipPrice=800.0)</div><div class="ttdoc">Конструктор с проверкой на корректность ввода</div><div class="ttdef"><b>Определения</b> Session.cpp:11</div></div>
+<div class="ttc" id="aclassDaySession_html_a983c6370c9cabce2b41390bd7d16e59f"><div class="ttname"><a href="classDaySession.html#a983c6370c9cabce2b41390bd7d16e59f">DaySession::getBasePrice</a></div><div class="ttdeci">double getBasePrice(SeatType type) const override</div><div class="ttdoc">&lt; цена для дневного сеанса</div><div class="ttdef"><b>Определения</b> Session.cpp:189</div></div>
+<div class="ttc" id="aclassEveningSession_html"><div class="ttname"><a href="classEveningSession.html">EveningSession</a></div><div class="ttdoc">Вечерний (ночной) сеанс</div><div class="ttdef"><b>Определения</b> Session.hpp:103</div></div>
+<div class="ttc" id="aclassEveningSession_html_a41f2d17cec2dc8559a4a7f15cd1fcfa8"><div class="ttname"><a href="classEveningSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">EveningSession::Session</a></div><div class="ttdeci">Session(int id, int movieId, int hallId, const std::string &amp;date, int startTime, int duration, double standardPrice=500.0, double vipPrice=800.0)</div><div class="ttdoc">Конструктор с проверкой на корректность ввода</div><div class="ttdef"><b>Определения</b> Session.cpp:11</div></div>
+<div class="ttc" id="aclassEveningSession_html_a61d26b3a2d3a77f42faa43b64ab89d1a"><div class="ttname"><a href="classEveningSession.html#a61d26b3a2d3a77f42faa43b64ab89d1a">EveningSession::getBasePrice</a></div><div class="ttdeci">double getBasePrice(SeatType type) const override</div><div class="ttdoc">&lt; цена для вечернего сеанса</div><div class="ttdef"><b>Определения</b> Session.cpp:195</div></div>
+<div class="ttc" id="aclassEveningSession_html_a810f401e9355942e0286708aae66047b"><div class="ttname"><a href="classEveningSession.html#a810f401e9355942e0286708aae66047b">EveningSession::eveningMultiplier</a></div><div class="ttdeci">static const double eveningMultiplier</div><div class="ttdoc">на сколько повышается цена</div><div class="ttdef"><b>Определения</b> Session.hpp:105</div></div>
+<div class="ttc" id="aclassSession_html_a00c3d425bca7fb974cc02b255a1f4768"><div class="ttname"><a href="classSession.html#a00c3d425bca7fb974cc02b255a1f4768">Session::getEndDayOffset</a></div><div class="ttdeci">int getEndDayOffset() const</div><div class="ttdoc">смещение дня окончания относительно дня начала (для вечерних/ночных)</div><div class="ttdef"><b>Определения</b> Session.cpp:68</div></div>
+<div class="ttc" id="aclassSession_html_a032f6dcead383d96019c126b7884da50"><div class="ttname"><a href="classSession.html#a032f6dcead383d96019c126b7884da50">Session::isEveningTime</a></div><div class="ttdeci">static bool isEveningTime(int startTime)</div><div class="ttdoc">Проверка необходимости повышенного тарифа</div><div class="ttdef"><b>Определения</b> Session.cpp:96</div></div>
+<div class="ttc" id="aclassSession_html_a1a9232e627b902f1ea1701f92423fddb"><div class="ttname"><a href="classSession.html#a1a9232e627b902f1ea1701f92423fddb">Session::getId</a></div><div class="ttdeci">int getId() const</div><div class="ttdoc">Геттеры для полей</div><div class="ttdef"><b>Определения</b> Session.cpp:38</div></div>
+<div class="ttc" id="aclassSession_html_a22c2d37310156e038316ba7bcbcb8171"><div class="ttname"><a href="classSession.html#a22c2d37310156e038316ba7bcbcb8171">Session::standardPrice</a></div><div class="ttdeci">double standardPrice</div><div class="ttdef"><b>Определения</b> Session.hpp:22</div></div>
+<div class="ttc" id="aclassSession_html_a2d74c1d902c39db813ae241c7da0cb77"><div class="ttname"><a href="classSession.html#a2d74c1d902c39db813ae241c7da0cb77">Session::getMovieId</a></div><div class="ttdeci">int getMovieId() const</div><div class="ttdoc">ID фильма</div><div class="ttdef"><b>Определения</b> Session.cpp:43</div></div>
+<div class="ttc" id="aclassSession_html_a300a45db61f2d736cd2f362f49ca85cb"><div class="ttname"><a href="classSession.html#a300a45db61f2d736cd2f362f49ca85cb">Session::vipPrice</a></div><div class="ttdeci">double vipPrice</div><div class="ttdef"><b>Определения</b> Session.hpp:23</div></div>
+<div class="ttc" id="aclassSession_html_a32d74984344e32b454cae59004868c34"><div class="ttname"><a href="classSession.html#a32d74984344e32b454cae59004868c34">Session::hallId</a></div><div class="ttdeci">int hallId</div><div class="ttdef"><b>Определения</b> Session.hpp:18</div></div>
+<div class="ttc" id="aclassSession_html_a3dbb708d46355ab8e508e4b4ed1fd61f"><div class="ttname"><a href="classSession.html#a3dbb708d46355ab8e508e4b4ed1fd61f">Session::getDuration</a></div><div class="ttdeci">int getDuration() const</div><div class="ttdoc">продолжительность</div><div class="ttdef"><b>Определения</b> Session.cpp:73</div></div>
+<div class="ttc" id="aclassSession_html_a40fe33141283136858bf8f11b6f5cc46"><div class="ttname"><a href="classSession.html#a40fe33141283136858bf8f11b6f5cc46">Session::id</a></div><div class="ttdeci">int id</div><div class="ttdef"><b>Определения</b> Session.hpp:16</div></div>
+<div class="ttc" id="aclassSession_html_a41f2d17cec2dc8559a4a7f15cd1fcfa8"><div class="ttname"><a href="classSession.html#a41f2d17cec2dc8559a4a7f15cd1fcfa8">Session::Session</a></div><div class="ttdeci">Session(int id, int movieId, int hallId, const std::string &amp;date, int startTime, int duration, double standardPrice=500.0, double vipPrice=800.0)</div><div class="ttdoc">Конструктор с проверкой на корректность ввода</div><div class="ttdef"><b>Определения</b> Session.cpp:11</div></div>
+<div class="ttc" id="aclassSession_html_a626c38f1eaf48595123ca9f081d0eacf"><div class="ttname"><a href="classSession.html#a626c38f1eaf48595123ca9f081d0eacf">Session::getHallId</a></div><div class="ttdeci">int getHallId() const</div><div class="ttdoc">ID зала</div><div class="ttdef"><b>Определения</b> Session.cpp:48</div></div>
+<div class="ttc" id="aclassSession_html_a645a542c6fde6f77489899bfebf26d29"><div class="ttname"><a href="classSession.html#a645a542c6fde6f77489899bfebf26d29">Session::dateToDays</a></div><div class="ttdeci">static int dateToDays(const std::string &amp;date)</div><div class="ttdoc">Перевод даты в количество дней с 01.01.2000 с проверкой на корректность даты</div><div class="ttdef"><b>Определения</b> Session.cpp:105</div></div>
+<div class="ttc" id="aclassSession_html_a67e3d6f21936f54af9e4991630cf42a8"><div class="ttname"><a href="classSession.html#a67e3d6f21936f54af9e4991630cf42a8">Session::movieId</a></div><div class="ttdeci">int movieId</div><div class="ttdef"><b>Определения</b> Session.hpp:17</div></div>
+<div class="ttc" id="aclassSession_html_a71b9df2de1483a92680ff1cd4a3d21af"><div class="ttname"><a href="classSession.html#a71b9df2de1483a92680ff1cd4a3d21af">Session::getDate</a></div><div class="ttdeci">const std::string &amp; getDate() const</div><div class="ttdoc">дата</div><div class="ttdef"><b>Определения</b> Session.cpp:53</div></div>
+<div class="ttc" id="aclassSession_html_a7cc41ca6f056ce6224c2bcbb0b8ec9cf"><div class="ttname"><a href="classSession.html#a7cc41ca6f056ce6224c2bcbb0b8ec9cf">Session::~Session</a></div><div class="ttdeci">virtual ~Session()=default</div><div class="ttdoc">виртуальный деструктор</div></div>
+<div class="ttc" id="aclassSession_html_a7f3c97bf693006320a3074a7d21d566d"><div class="ttname"><a href="classSession.html#a7f3c97bf693006320a3074a7d21d566d">Session::duration</a></div><div class="ttdeci">int duration</div><div class="ttdef"><b>Определения</b> Session.hpp:21</div></div>
+<div class="ttc" id="aclassSession_html_a833d3c34159741f83ad9b7a4f372529e"><div class="ttname"><a href="classSession.html#a833d3c34159741f83ad9b7a4f372529e">Session::overlapsWith</a></div><div class="ttdeci">bool overlapsWith(const Session &amp;other) const</div><div class="ttdoc">Проверка пересечения сеансов</div><div class="ttdef"><b>Определения</b> Session.cpp:164</div></div>
+<div class="ttc" id="aclassSession_html_a839e604d41847481bb7e84e99d0c3e57"><div class="ttname"><a href="classSession.html#a839e604d41847481bb7e84e99d0c3e57">Session::startTime</a></div><div class="ttdeci">int startTime</div><div class="ttdef"><b>Определения</b> Session.hpp:20</div></div>
+<div class="ttc" id="aclassSession_html_a8b78fa4eb8d9d7626bba4c952d8ac1be"><div class="ttname"><a href="classSession.html#a8b78fa4eb8d9d7626bba4c952d8ac1be">Session::isCancelled</a></div><div class="ttdeci">bool isCancelled() const</div><div class="ttdoc">проверка отменен сеанс или нет</div><div class="ttdef"><b>Определения</b> Session.cpp:178</div></div>
+<div class="ttc" id="aclassSession_html_a936bcd7d5536dce9ab7ddf9bfe46c6da"><div class="ttname"><a href="classSession.html#a936bcd7d5536dce9ab7ddf9bfe46c6da">Session::getVipPrice</a></div><div class="ttdeci">double getVipPrice() const</div><div class="ttdoc">цена билета на вип место</div><div class="ttdef"><b>Определения</b> Session.cpp:83</div></div>
+<div class="ttc" id="aclassSession_html_aa0b68776d4ebd911a9541df7bf72e258"><div class="ttname"><a href="classSession.html#aa0b68776d4ebd911a9541df7bf72e258">Session::cancelled</a></div><div class="ttdeci">bool cancelled</div><div class="ttdef"><b>Определения</b> Session.hpp:25</div></div>
+<div class="ttc" id="aclassSession_html_aa2b3cc85de98fc8a387c398cbcf3bcd8"><div class="ttname"><a href="classSession.html#aa2b3cc85de98fc8a387c398cbcf3bcd8">Session::getEndTime</a></div><div class="ttdeci">int getEndTime() const</div><div class="ttdoc">время конца (в минутах)</div><div class="ttdef"><b>Определения</b> Session.cpp:63</div></div>
+<div class="ttc" id="aclassSession_html_aa4570b069c5c0abedbf8745d37117314"><div class="ttname"><a href="classSession.html#aa4570b069c5c0abedbf8745d37117314">Session::getStandardPrice</a></div><div class="ttdeci">double getStandardPrice() const</div><div class="ttdoc">базовая цена билета</div><div class="ttdef"><b>Определения</b> Session.cpp:78</div></div>
+<div class="ttc" id="aclassSession_html_aa4d80cc003bcbb43c5a941625ae0f66c"><div class="ttname"><a href="classSession.html#aa4d80cc003bcbb43c5a941625ae0f66c">Session::getStartTime</a></div><div class="ttdeci">int getStartTime() const</div><div class="ttdoc">время начала (в минутах)</div><div class="ttdef"><b>Определения</b> Session.cpp:58</div></div>
+<div class="ttc" id="aclassSession_html_aa6bf46a675f61424635ed4477060a01f"><div class="ttname"><a href="classSession.html#aa6bf46a675f61424635ed4477060a01f">Session::cancel</a></div><div class="ttdeci">void cancel()</div><div class="ttdoc">отмена</div><div class="ttdef"><b>Определения</b> Session.cpp:183</div></div>
+<div class="ttc" id="aclassSession_html_ac48c1ea7194144aa4939260b485d88dc"><div class="ttname"><a href="classSession.html#ac48c1ea7194144aa4939260b485d88dc">Session::date</a></div><div class="ttdeci">std::string date</div><div class="ttdef"><b>Определения</b> Session.hpp:19</div></div>
+<div class="ttc" id="aclassSession_html_ad96cb2f66fb9c2812b736af0f69ef69b"><div class="ttname"><a href="classSession.html#ad96cb2f66fb9c2812b736af0f69ef69b">Session::getBasePrice</a></div><div class="ttdeci">virtual double getBasePrice(SeatType type) const =0</div><div class="ttdoc">Виртуальная функция функция расчёта стоимости места</div></div>
+<div class="ttc" id="aclassSession_html_aed2a3dabca102ac6641e4f410d7a9907"><div class="ttname"><a href="classSession.html#aed2a3dabca102ac6641e4f410d7a9907">Session::getPriceWithoutMultiplier</a></div><div class="ttdeci">double getPriceWithoutMultiplier(SeatType type) const</div><div class="ttdoc">Получение стоимости места без учёта времени сеанса (с проверкой типа места).</div><div class="ttdef"><b>Определения</b> Session.cpp:88</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="Session_8hpp.html">Session.hpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

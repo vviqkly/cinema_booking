@@ -1,0 +1,159 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Исходный файл include/Hall.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('Hall_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Hall.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Hall_8hpp.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="Seat_8hpp.html">Seat.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span></div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classHall.html">   14</a></span><span class="keyword">class </span><a class="code hl_function" href="classHall.html#a803b6ebeefa40aad908ce99807f70205">Hall</a></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>{</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classHall.html#a5d7df5a390f4dadc26c2dcdf4aa58f37">   17</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classHall.html#a5d7df5a390f4dadc26c2dcdf4aa58f37">id</a>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classHall.html#a373ba0776a748b0c844f0395d207a7fe">   18</a></span>    std::string <a class="code hl_variable" href="classHall.html#a373ba0776a748b0c844f0395d207a7fe">name</a>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classHall.html#a5c7213fabb916cbc4c05bf77cf1f92b9">   19</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classHall.html#a5c7213fabb916cbc4c05bf77cf1f92b9">rows</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classHall.html#a310490294fc071d90047dbb184ccb244">   20</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classHall.html#a310490294fc071d90047dbb184ccb244">seatsPerRow</a>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classHall.html#ae385e61a19edfc40d7f210de6c76c7bb">   21</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classHall.html#ae385e61a19edfc40d7f210de6c76c7bb">vipRows</a>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classHall.html#a01290b86d22973575aae51bea30faafd">   23</a></span>    std::vector&lt;Seat&gt; <a class="code hl_variable" href="classHall.html#a01290b86d22973575aae51bea30faafd">seats</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classHall.html#a9d40bd75955a56a0d6edaf3a0d994b9c">generateSeats</a>();</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_function" href="classHall.html#a803b6ebeefa40aad908ce99807f70205">Hall</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>, <span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classHall.html#a373ba0776a748b0c844f0395d207a7fe">name</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="classHall.html#a5c7213fabb916cbc4c05bf77cf1f92b9">rows</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="classHall.html#a310490294fc071d90047dbb184ccb244">seatsPerRow</a>, <span class="keywordtype">int</span> <a class="code hl_variable" href="classHall.html#ae385e61a19edfc40d7f210de6c76c7bb">vipRows</a>);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classHall.html#a901769633958f4b7430159875c70a686">getId</a>() <span class="keyword">const</span>;  </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classHall.html#adef4bea7f4a6ac1739f2ffb0b7988681">getName</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classHall.html#a7fd1ccb79b6057d2d4fb8de59deb20cc">getRows</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classHall.html#a5e78da35c57dd1440395089a5c355d5e">getSeatsPerRow</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classHall.html#a8816f1a2b31cc72bbdb43e3fd8fd7e8a">getVipRows</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classHall.html#a045d4f3dc69e10d25296a96bcb9c6d7e">getCapacity</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keyword">const</span> std::vector&lt;Seat&gt;&amp; <a class="code hl_function" href="classHall.html#afc67686ac4c323da3934f12e33935c89">getSeats</a>() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classHall.html#a36fe35d4f128beac9e2f1e809f50538f">hasSeat</a>(<span class="keywordtype">int</span> row, <span class="keywordtype">int</span> number) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">const</span> <a class="code hl_class" href="classSeat.html">Seat</a>&amp; <a class="code hl_function" href="classHall.html#a22fd834a84f5004e9aedb5fc661acf1b">getSeat</a>(<span class="keywordtype">int</span> row, <span class="keywordtype">int</span> number) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>};</div>
+</div>
+<div class="ttc" id="aSeat_8hpp_html"><div class="ttname"><a href="Seat_8hpp.html">Seat.hpp</a></div><div class="ttdoc">Класс сиденья (места) в зале</div></div>
+<div class="ttc" id="aclassHall_html_a01290b86d22973575aae51bea30faafd"><div class="ttname"><a href="classHall.html#a01290b86d22973575aae51bea30faafd">Hall::seats</a></div><div class="ttdeci">std::vector&lt; Seat &gt; seats</div><div class="ttdef"><b>Определения</b> Hall.hpp:23</div></div>
+<div class="ttc" id="aclassHall_html_a045d4f3dc69e10d25296a96bcb9c6d7e"><div class="ttname"><a href="classHall.html#a045d4f3dc69e10d25296a96bcb9c6d7e">Hall::getCapacity</a></div><div class="ttdeci">int getCapacity() const</div><div class="ttdoc">общее кол-во мест в зале</div><div class="ttdef"><b>Определения</b> Hall.cpp:75</div></div>
+<div class="ttc" id="aclassHall_html_a22fd834a84f5004e9aedb5fc661acf1b"><div class="ttname"><a href="classHall.html#a22fd834a84f5004e9aedb5fc661acf1b">Hall::getSeat</a></div><div class="ttdeci">const Seat &amp; getSeat(int row, int number) const</div><div class="ttdoc">Получение места по номеру ряда и места</div><div class="ttdef"><b>Определения</b> Hall.cpp:90</div></div>
+<div class="ttc" id="aclassHall_html_a310490294fc071d90047dbb184ccb244"><div class="ttname"><a href="classHall.html#a310490294fc071d90047dbb184ccb244">Hall::seatsPerRow</a></div><div class="ttdeci">int seatsPerRow</div><div class="ttdef"><b>Определения</b> Hall.hpp:20</div></div>
+<div class="ttc" id="aclassHall_html_a36fe35d4f128beac9e2f1e809f50538f"><div class="ttname"><a href="classHall.html#a36fe35d4f128beac9e2f1e809f50538f">Hall::hasSeat</a></div><div class="ttdeci">bool hasSeat(int row, int number) const</div><div class="ttdoc">Проверка существования места в зале</div><div class="ttdef"><b>Определения</b> Hall.cpp:85</div></div>
+<div class="ttc" id="aclassHall_html_a373ba0776a748b0c844f0395d207a7fe"><div class="ttname"><a href="classHall.html#a373ba0776a748b0c844f0395d207a7fe">Hall::name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Определения</b> Hall.hpp:18</div></div>
+<div class="ttc" id="aclassHall_html_a5c7213fabb916cbc4c05bf77cf1f92b9"><div class="ttname"><a href="classHall.html#a5c7213fabb916cbc4c05bf77cf1f92b9">Hall::rows</a></div><div class="ttdeci">int rows</div><div class="ttdef"><b>Определения</b> Hall.hpp:19</div></div>
+<div class="ttc" id="aclassHall_html_a5d7df5a390f4dadc26c2dcdf4aa58f37"><div class="ttname"><a href="classHall.html#a5d7df5a390f4dadc26c2dcdf4aa58f37">Hall::id</a></div><div class="ttdeci">int id</div><div class="ttdef"><b>Определения</b> Hall.hpp:17</div></div>
+<div class="ttc" id="aclassHall_html_a5e78da35c57dd1440395089a5c355d5e"><div class="ttname"><a href="classHall.html#a5e78da35c57dd1440395089a5c355d5e">Hall::getSeatsPerRow</a></div><div class="ttdeci">int getSeatsPerRow() const</div><div class="ttdoc">кол-во мест в ряду</div><div class="ttdef"><b>Определения</b> Hall.cpp:65</div></div>
+<div class="ttc" id="aclassHall_html_a7fd1ccb79b6057d2d4fb8de59deb20cc"><div class="ttname"><a href="classHall.html#a7fd1ccb79b6057d2d4fb8de59deb20cc">Hall::getRows</a></div><div class="ttdeci">int getRows() const</div><div class="ttdoc">кол-во рядов</div><div class="ttdef"><b>Определения</b> Hall.cpp:60</div></div>
+<div class="ttc" id="aclassHall_html_a803b6ebeefa40aad908ce99807f70205"><div class="ttname"><a href="classHall.html#a803b6ebeefa40aad908ce99807f70205">Hall::Hall</a></div><div class="ttdeci">Hall(int id, const std::string &amp;name, int rows, int seatsPerRow, int vipRows)</div><div class="ttdoc">Конструктор с проверкой на корректность ввода</div><div class="ttdef"><b>Определения</b> Hall.cpp:10</div></div>
+<div class="ttc" id="aclassHall_html_a8816f1a2b31cc72bbdb43e3fd8fd7e8a"><div class="ttname"><a href="classHall.html#a8816f1a2b31cc72bbdb43e3fd8fd7e8a">Hall::getVipRows</a></div><div class="ttdeci">int getVipRows() const</div><div class="ttdoc">кол-во вип рядов</div><div class="ttdef"><b>Определения</b> Hall.cpp:70</div></div>
+<div class="ttc" id="aclassHall_html_a901769633958f4b7430159875c70a686"><div class="ttname"><a href="classHall.html#a901769633958f4b7430159875c70a686">Hall::getId</a></div><div class="ttdeci">int getId() const</div><div class="ttdoc">Геттеры для всех полей</div><div class="ttdef"><b>Определения</b> Hall.cpp:50</div></div>
+<div class="ttc" id="aclassHall_html_a9d40bd75955a56a0d6edaf3a0d994b9c"><div class="ttname"><a href="classHall.html#a9d40bd75955a56a0d6edaf3a0d994b9c">Hall::generateSeats</a></div><div class="ttdeci">void generateSeats()</div><div class="ttdoc">Создание мест в зале</div><div class="ttdef"><b>Определения</b> Hall.cpp:35</div></div>
+<div class="ttc" id="aclassHall_html_adef4bea7f4a6ac1739f2ffb0b7988681"><div class="ttname"><a href="classHall.html#adef4bea7f4a6ac1739f2ffb0b7988681">Hall::getName</a></div><div class="ttdeci">const std::string &amp; getName() const</div><div class="ttdoc">название</div><div class="ttdef"><b>Определения</b> Hall.cpp:55</div></div>
+<div class="ttc" id="aclassHall_html_ae385e61a19edfc40d7f210de6c76c7bb"><div class="ttname"><a href="classHall.html#ae385e61a19edfc40d7f210de6c76c7bb">Hall::vipRows</a></div><div class="ttdeci">int vipRows</div><div class="ttdef"><b>Определения</b> Hall.hpp:21</div></div>
+<div class="ttc" id="aclassHall_html_afc67686ac4c323da3934f12e33935c89"><div class="ttname"><a href="classHall.html#afc67686ac4c323da3934f12e33935c89">Hall::getSeats</a></div><div class="ttdeci">const std::vector&lt; Seat &gt; &amp; getSeats() const</div><div class="ttdoc">вектор мест</div><div class="ttdef"><b>Определения</b> Hall.cpp:80</div></div>
+<div class="ttc" id="aclassSeat_html"><div class="ttname"><a href="classSeat.html">Seat</a></div><div class="ttdef"><b>Определения</b> Seat.hpp:22</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="Hall_8hpp.html">Hall.hpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

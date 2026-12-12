@@ -1,0 +1,139 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Список членов класса</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classCinema.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Cinema Список членов класса</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Полный список членов класса <a class="el" href="classCinema.html">Cinema</a>, включая наследуемые из базового класса</p>
+<table class="directory">
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a638328ecd82ab344b7fcd7b94ce0bc47">addHall</a>(const std::string &amp;name, int rows, int seatsPerRow, int vipRows)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#ade152f60ffebabfb0cc233081fdda977">addMovie</a>(const std::string &amp;title, const std::string &amp;genre, int duration, int ageRating, const std::string &amp;description)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a6ec4d90f94078dca37da195d7f749560">addSession</a>(int movieId, int hallId, const std::string &amp;date, int startTime, double standardPrice=500.0, double vipPrice=800.0)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a8969c207e3789b1a4d59a2a1a93b0f73">bookings</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a2c1dd086b4ebfa0b583065f8ee8049ee">calculatePrice</a>(int sessionId, int row, int number, TicketType type) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#ac01dc84d8587deb866c9c3745c58782e">cancelBooking</a>(int id)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#aa1dfbcc6803fd2469de5103e525d2881">cancelSession</a>(int id)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a326f3bc3964e1afe7afead64cc74285b">createBooking</a>(const std::string &amp;customerName, int sessionId, const std::vector&lt; SeatSelection &gt; &amp;selections)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#ae17e945bc8564f014a3a5db98c611086">findBooking</a>(int id) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a89a520d10b9bbf1d78f5029af785fe5e">findHall</a>(int id) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a83fd77a4d01727726f6875daabd68536">findIndexById</a>(const std::vector&lt; T &gt; &amp;objects, int id)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span><span class="mlabel">static</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a752f5567d3c10a51999c9408930960a7">findMovie</a>(int id) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a81731f46e80189cdd55f4e45b484b515">findSession</a>(int id) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#aac27579429fd63c06090d9afaeef7500">getBookedSeats</a>(int sessionId) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a8f4a432e92652031c7a9e18844a040f5">getBookings</a>() const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a9e2f7c065a691189d456f792ec05d334">getHalls</a>() const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a4eb4e5df4222eaea3d1b10576012e531">getMovies</a>() const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a1b3b0a4e2efb896c8fa68bb8a5889eaf">getSessions</a>() const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a217bd9fb0f788955d8cc819f0d16b268">getSessionsByDate</a>(const std::string &amp;date) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a6eb67f68d6af6049d24863275218573c">getSessionsByMovie</a>(int movieId) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a1121a7bc6024a4ecaede89de595505cd">halls</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#afd05c35cc47a37bd7a9536c88743a6a1">isSeatAvailable</a>(int sessionId, int row, int number) const</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a85a091c239931fb90e0b1093895df260">loadDatabase</a>(Cinema &amp;cinema, QSqlDatabase &amp;db)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">friend</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a68a004ebe1c4d487c23971e2bfd3bb44">movies</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a0f995dfde3e836a0176dc3eb58efa2e7">nextBookingId</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#addae22222fd03f54c05008852ebd313c">nextHallId</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a8fe44dc06de6779b77a1bc7e21baf420">nextMovieId</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#a41668e409d39f837f93e3a89d47c0e7b">nextSessionId</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a5dfb0518778a80d94d37f356d408b679">nextTicketId</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#adb2fd4246a9d109cad7705dbf3983ab4">removeMovie</a>(int id)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classCinema.html#a51d218544c6ab1974fc625c11ed19879">sessions</a></td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classCinema.html#afe60a7865a8b28859dd510595563869a">updateMovie</a>(int id, const std::string &amp;title, const std::string &amp;genre, int duration, int ageRating, const std::string &amp;description)</td><td class="entry"><a class="el" href="classCinema.html">Cinema</a></td><td class="entry"></td></tr>
+</table></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

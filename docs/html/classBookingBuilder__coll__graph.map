@@ -1,0 +1,5 @@
+<map id="BookingBuilder" name="BookingBuilder">
+<area shape="rect" id="Node000001" title="Пошаговое создание бронирования (паттерн строитель)." alt="" coords="5,575,164,848"/>
+<area shape="rect" id="Node000002" href="$classCinema.html" title="Кинотеатр" alt="" coords="20,5,149,502"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,499,87,558,82,558,84,505"/>
+</map>

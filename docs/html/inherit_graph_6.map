@@ -1,0 +1,7 @@
+<map id="Иерархия классов. Графический вид." name="Иерархия классов. Графический вид.">
+<area shape="rect" id="Node000000" href="$classSession.html" title="Абстрактный класс сеанса" alt="" coords="5,32,77,60"/>
+<area shape="rect" id="Node000001" href="$classDaySession.html" title="Дневной сеанс" alt="" coords="138,5,235,33"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="91,34,140,27,135,29,93,39"/>
+<area shape="rect" id="Node000002" href="$classEveningSession.html" title="Вечерний (ночной) сеанс" alt="" coords="125,57,248,85"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="92,52,127,60,122,61,92,57"/>
+</map>

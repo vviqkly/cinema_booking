@@ -1,0 +1,27 @@
+<map id="include/Ticket.hpp" name="include/Ticket.hpp">
+<area shape="rect" id="Node000001" title="Класс билета" alt="" coords="481,5,620,33"/>
+<area shape="rect" id="Node000002" href="$Booking_8hpp.html" title="Класс бронирования" alt="" coords="397,81,550,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="528,42,489,83,485,78,524,45"/>
+<area shape="rect" id="Node000012" href="$Ticket_8cpp.html" title="Реализация методов класса Ticket." alt="" coords="574,81,684,109"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="576,41,618,81,613,80,575,46"/>
+<area shape="rect" id="Node000003" href="$Cinema_8hpp.html" title="Класс кинотеатра и функции для работы с БД" alt="" coords="318,157,468,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="450,118,409,158,406,154,445,121"/>
+<area shape="rect" id="Node000011" href="$Booking_8cpp.html" title="Реализация методов класса Booking." alt="" coords="492,157,617,184"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="500,117,543,157,538,156,498,122"/>
+<area shape="rect" id="Node000004" href="$BookingBuilder_8hpp.html" title="Класс для создания бронирования" alt="" coords="109,232,307,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="344,191,242,234,240,229,349,189"/>
+<area shape="rect" id="Node000006" href="$Gui_8cpp.html" title="Графический интерфейс кинотеатра (Qt)." alt="" coords="5,308,99,336"/>
+<area shape="poly" id="edge9_Node000003_Node000006" title=" " alt="" coords="300,183,184,204,133,218,99,234,83,251,71,271,57,309,53,306,66,268,79,248,96,230,131,213,183,199,305,180"/>
+<area shape="rect" id="Node000007" href="$main_8cpp.html" title="Консольный интерфейс кинотеатра" alt="" coords="317,308,422,336"/>
+<area shape="poly" id="edge10_Node000003_Node000007" title=" " alt="" coords="383,197,373,233,370,274,370,309,366,306,364,273,368,232,379,201"/>
+<area shape="rect" id="Node000008" href="$Cinema_8cpp.html" title="Реализация методов класса Cinema." alt="" coords="382,232,503,260"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="412,195,436,233,431,231,410,200"/>
+<area shape="rect" id="Node000009" href="$Database_8cpp.html" title="Работа с базой данных SQLite." alt="" coords="528,232,661,260"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="444,187,561,232,556,232,443,193"/>
+<area shape="rect" id="Node000010" href="$main__gui_8cpp.html" title="Запуск графического интерфейса кинотеатра" alt="" coords="685,232,816,260"/>
+<area shape="poly" id="edge11_Node000003_Node000010" title=" " alt="" coords="473,185,689,231,684,232,472,191"/>
+<area shape="rect" id="Node000005" href="$BookingBuilder_8cpp.html" title="Реализация методов класса BookingBuilder." alt="" coords="123,308,293,336"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="210,274,210,309,206,306,206,278"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="168,269,81,310,79,305,165,265"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="251,264,343,307,338,308,250,269"/>
+</map>

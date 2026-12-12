@@ -1,0 +1,41 @@
+<map id="src/Cinema.cpp" name="src/Cinema.cpp">
+<area shape="rect" id="Node000001" title="Реализация методов класса Cinema." alt="" coords="396,5,517,33"/>
+<area shape="rect" id="Node000002" href="$Cinema_8hpp.html" title="Класс кинотеатра и функции для работы с БД" alt="" coords="350,81,449,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="448,32,421,71,417,67,445,35"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="473,81,558,109"/>
+<area shape="poly" id="edge24_Node000001_Node000015" title=" " alt="" coords="468,31,498,69,493,69,467,36"/>
+<area shape="rect" id="Node000003" href="$Movie_8hpp.html" title="Класс фильма" alt="" coords="5,157,95,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="348,109,111,159,109,154,350,104"/>
+<area shape="rect" id="Node000006" href="$Hall_8hpp.html" title="Класс зала кинотеатра" alt="" coords="243,157,318,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="376,111,316,151,313,146,380,108"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="315,232,377,260"/>
+<area shape="poly" id="edge20_Node000002_Node000008" title=" " alt="" coords="397,107,358,219,354,216,393,111"/>
+<area shape="rect" id="Node000009" href="$Session_8hpp.html" title="Классы сеансов (дневной, вечерний/ночной)." alt="" coords="119,157,218,184"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="356,111,226,154,223,149,360,107"/>
+<area shape="rect" id="Node000010" href="$Booking_8hpp.html" title="Класс бронирования" alt="" coords="392,157,494,184"/>
+<area shape="poly" id="edge13_Node000002_Node000010" title=" " alt="" coords="408,107,430,144,425,143,406,112"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="518,157,595,184"/>
+<area shape="poly" id="edge21_Node000002_Node000012" title=" " alt="" coords="428,107,518,149,513,150,427,112"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="619,157,678,184"/>
+<area shape="poly" id="edge22_Node000002_Node000013" title=" " alt="" coords="445,107,606,155,601,156,445,112"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="702,157,771,184"/>
+<area shape="poly" id="edge23_Node000002_Node000014" title=" " alt="" coords="449,104,690,155,685,157,449,109"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="322,384,402,411"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="64,182,142,251,195,293,251,333,324,376,318,376,249,338,192,297,139,255,63,187"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="182,232,240,260"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="79,182,171,224,167,227,79,188"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="270,183,236,223,232,219,266,187"/>
+<area shape="rect" id="Node000007" href="$Seat_8hpp.html" title="Класс сиденья (места) в зале" alt="" coords="262,308,340,336"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="284,182,299,293,294,292,281,187"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="293,182,327,221,322,221,292,187"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="313,334,344,372,339,371,311,339"/>
+<area shape="poly" id="edge12_Node000009_Node000005" title=" " alt="" coords="177,182,199,219,194,219,176,187"/>
+<area shape="poly" id="edge11_Node000009_Node000007" title=" " alt="" coords="166,182,163,220,165,240,172,259,187,276,206,289,249,309,244,310,203,294,183,280,168,261,160,242,157,220,164,187"/>
+<area shape="poly" id="edge19_Node000010_Node000004" title=" " alt="" coords="463,182,481,198,497,216,507,238,505,261,483,297,456,329,426,356,397,377,395,372,423,352,452,326,479,294,499,259,501,239,493,219,478,201,462,188"/>
+<area shape="poly" id="edge17_Node000010_Node000005" title=" " alt="" coords="400,186,257,233,255,228,404,183"/>
+<area shape="poly" id="edge18_Node000010_Node000008" title=" " alt="" coords="428,184,377,225,374,221,424,186"/>
+<area shape="rect" id="Node000011" href="$Ticket_8hpp.html" title="Класс билета" alt="" coords="402,232,490,260"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="445,183,447,218,443,215,442,187"/>
+<area shape="poly" id="edge16_Node000011_Node000004" title=" " alt="" coords="441,259,379,372,375,368,436,261"/>
+<area shape="poly" id="edge15_Node000011_Node000007" title=" " alt="" coords="423,260,341,303,339,298,418,262"/>
+</map>

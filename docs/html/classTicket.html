@@ -1,0 +1,492 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cinema booking: Класс Ticket</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Cinema booking<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classTicket.html','','classTicket-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс Ticket</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Билет  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="Ticket_8hpp_source.html">Ticket.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Граф связей класса Ticket:</div>
+<div class="dyncontent">
+<div class="center"><img src="classTicket__coll__graph.png" border="0" usemap="#aTicket_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="aTicket_coll__map" id="aTicket_coll__map">
+<area shape="rect" title="Билет" alt="" coords="5,285,133,558"/>
+<area shape="rect" href="classSeat.html" title=" " alt="" coords="12,5,126,212"/>
+<area shape="poly" title=" " alt="" coords="70,209,72,268,67,268,69,214"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ae3b381a28d252c586a6e48e4430d3ef8" id="r_ae3b381a28d252c586a6e48e4430d3ef8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3b381a28d252c586a6e48e4430d3ef8">Ticket</a> (int <a class="el" href="#a6cb28d819e01c727ff9966b183f99a4f">id</a>, int <a class="el" href="#a287979c068811b970c2c3c20caa171a6">sessionId</a>, const <a class="el" href="classSeat.html">Seat</a> &amp;<a class="el" href="#a54101664189061e692eb813e29060a1b">seat</a>, <a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a> <a class="el" href="#aa7a7c5ef2bb121e428e90cc88a329384">type</a>, double <a class="el" href="#aac6797876353539ff802c6eea97dfb6e">price</a>)</td></tr>
+<tr class="memdesc:ae3b381a28d252c586a6e48e4430d3ef8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор с проверкой на корректность ввода  <br /></td></tr>
+<tr class="memitem:af280b3fa8870fd0311e8d86cf19dcf5a" id="r_af280b3fa8870fd0311e8d86cf19dcf5a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af280b3fa8870fd0311e8d86cf19dcf5a">getId</a> () const</td></tr>
+<tr class="memdesc:af280b3fa8870fd0311e8d86cf19dcf5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геттеры для полей  <br /></td></tr>
+<tr class="memitem:aca353c229515d0c67061f59a60c9d5a3" id="r_aca353c229515d0c67061f59a60c9d5a3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca353c229515d0c67061f59a60c9d5a3">getSessionId</a> () const</td></tr>
+<tr class="memdesc:aca353c229515d0c67061f59a60c9d5a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">ID сеанса  <br /></td></tr>
+<tr class="memitem:a439161f6662b1a4d9a1fe7be82e439be" id="r_a439161f6662b1a4d9a1fe7be82e439be"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classSeat.html">Seat</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a439161f6662b1a4d9a1fe7be82e439be">getSeat</a> () const</td></tr>
+<tr class="memdesc:a439161f6662b1a4d9a1fe7be82e439be"><td class="mdescLeft">&#160;</td><td class="mdescRight">место  <br /></td></tr>
+<tr class="memitem:a1124f7129f9906520061722c21546e9c" id="r_a1124f7129f9906520061722c21546e9c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1124f7129f9906520061722c21546e9c">getType</a> () const</td></tr>
+<tr class="memdesc:a1124f7129f9906520061722c21546e9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">тип билета  <br /></td></tr>
+<tr class="memitem:a6dc4d636abbc22dc29399f7e871fb586" id="r_a6dc4d636abbc22dc29399f7e871fb586"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6dc4d636abbc22dc29399f7e871fb586">getPrice</a> () const</td></tr>
+<tr class="memdesc:a6dc4d636abbc22dc29399f7e871fb586"><td class="mdescLeft">&#160;</td><td class="mdescRight">стоимость  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:ab57dcaefa3ce588d03e871ef2db78f0a" id="r_ab57dcaefa3ce588d03e871ef2db78f0a"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab57dcaefa3ce588d03e871ef2db78f0a">calculatePrice</a> (double basePrice, <a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a> <a class="el" href="#aa7a7c5ef2bb121e428e90cc88a329384">type</a>)</td></tr>
+<tr class="memdesc:ab57dcaefa3ce588d03e871ef2db78f0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расчёт стоимости билета с учётом скидки  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a6cb28d819e01c727ff9966b183f99a4f" id="r_a6cb28d819e01c727ff9966b183f99a4f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cb28d819e01c727ff9966b183f99a4f">id</a></td></tr>
+<tr class="memitem:a287979c068811b970c2c3c20caa171a6" id="r_a287979c068811b970c2c3c20caa171a6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a287979c068811b970c2c3c20caa171a6">sessionId</a></td></tr>
+<tr class="memitem:a54101664189061e692eb813e29060a1b" id="r_a54101664189061e692eb813e29060a1b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSeat.html">Seat</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54101664189061e692eb813e29060a1b">seat</a></td></tr>
+<tr class="memitem:aa7a7c5ef2bb121e428e90cc88a329384" id="r_aa7a7c5ef2bb121e428e90cc88a329384"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa7a7c5ef2bb121e428e90cc88a329384">type</a></td></tr>
+<tr class="memitem:aac6797876353539ff802c6eea97dfb6e" id="r_aac6797876353539ff802c6eea97dfb6e"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac6797876353539ff802c6eea97dfb6e">price</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Друзья</h2></td></tr>
+<tr class="memitem:a8a5e58a92533e62307fd04b800a3387b" id="r_a8a5e58a92533e62307fd04b800a3387b"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a5e58a92533e62307fd04b800a3387b">operator&lt;&lt;</a> (std::ostream &amp;out, const <a class="el" href="classTicket.html">Ticket</a> &amp;ticket)</td></tr>
+<tr class="memdesc:a8a5e58a92533e62307fd04b800a3387b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вывод информации о билете (ID, ряд, место, категория, стоимость).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Билет </p>
+<p>Поля: ID билета, ID сеанса, место, тип билета, стоимость </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="ae3b381a28d252c586a6e48e4430d3ef8" name="ae3b381a28d252c586a6e48e4430d3ef8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3b381a28d252c586a6e48e4430d3ef8">&#9670;&#160;</a></span>Ticket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Ticket::Ticket </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>sessionId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classSeat.html">Seat</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>seat</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>price</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор с проверкой на корректность ввода </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ab57dcaefa3ce588d03e871ef2db78f0a" name="ab57dcaefa3ce588d03e871ef2db78f0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab57dcaefa3ce588d03e871ef2db78f0a">&#9670;&#160;</a></span>calculatePrice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Ticket::calculatePrice </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>basePrice</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Расчёт стоимости билета с учётом скидки </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">basePrice</td><td>цена места с учётом тарифа сеанса </td></tr>
+    <tr><td class="paramname">type</td><td>тип билета </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>стоимость билета (с округлением до копеек) </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>при неверной цене или типе билета </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af280b3fa8870fd0311e8d86cf19dcf5a" name="af280b3fa8870fd0311e8d86cf19dcf5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af280b3fa8870fd0311e8d86cf19dcf5a">&#9670;&#160;</a></span>getId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Ticket::getId </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Геттеры для полей </p>
+<p>ID билета </p>
+
+</div>
+</div>
+<a id="a6dc4d636abbc22dc29399f7e871fb586" name="a6dc4d636abbc22dc29399f7e871fb586"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dc4d636abbc22dc29399f7e871fb586">&#9670;&#160;</a></span>getPrice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Ticket::getPrice </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>стоимость </p>
+
+</div>
+</div>
+<a id="a439161f6662b1a4d9a1fe7be82e439be" name="a439161f6662b1a4d9a1fe7be82e439be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a439161f6662b1a4d9a1fe7be82e439be">&#9670;&#160;</a></span>getSeat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classSeat.html">Seat</a> &amp; Ticket::getSeat </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>место </p>
+
+</div>
+</div>
+<a id="aca353c229515d0c67061f59a60c9d5a3" name="aca353c229515d0c67061f59a60c9d5a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca353c229515d0c67061f59a60c9d5a3">&#9670;&#160;</a></span>getSessionId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Ticket::getSessionId </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ID сеанса </p>
+
+</div>
+</div>
+<a id="a1124f7129f9906520061722c21546e9c" name="a1124f7129f9906520061722c21546e9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1124f7129f9906520061722c21546e9c">&#9670;&#160;</a></span>getType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a> Ticket::getType </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>тип билета </p>
+
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Друзья класса и относящимся к классу обозначения</h2>
+<a id="a8a5e58a92533e62307fd04b800a3387b" name="a8a5e58a92533e62307fd04b800a3387b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a5e58a92533e62307fd04b800a3387b">&#9670;&#160;</a></span>operator&lt;&lt;</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::ostream &amp; operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classTicket.html">Ticket</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>ticket</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вывод информации о билете (ID, ряд, место, категория, стоимость). </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a6cb28d819e01c727ff9966b183f99a4f" name="a6cb28d819e01c727ff9966b183f99a4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6cb28d819e01c727ff9966b183f99a4f">&#9670;&#160;</a></span>id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Ticket::id</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aac6797876353539ff802c6eea97dfb6e" name="aac6797876353539ff802c6eea97dfb6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac6797876353539ff802c6eea97dfb6e">&#9670;&#160;</a></span>price</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Ticket::price</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a54101664189061e692eb813e29060a1b" name="a54101664189061e692eb813e29060a1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54101664189061e692eb813e29060a1b">&#9670;&#160;</a></span>seat</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSeat.html">Seat</a> Ticket::seat</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a287979c068811b970c2c3c20caa171a6" name="a287979c068811b970c2c3c20caa171a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a287979c068811b970c2c3c20caa171a6">&#9670;&#160;</a></span>sessionId</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Ticket::sessionId</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa7a7c5ef2bb121e428e90cc88a329384" name="aa7a7c5ef2bb121e428e90cc88a329384"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7a7c5ef2bb121e428e90cc88a329384">&#9670;&#160;</a></span>type</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="Ticket_8hpp.html#a4c0ab886570eedf7c4ab55ac06a3ce40">TicketType</a> Ticket::type</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>include/<a class="el" href="Ticket_8hpp_source.html">Ticket.hpp</a></li>
+<li>src/<a class="el" href="Ticket_8cpp.html">Ticket.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="classTicket.html">Ticket</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
