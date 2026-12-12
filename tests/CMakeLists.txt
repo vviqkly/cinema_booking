@@ -9,7 +9,17 @@ set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
 
 FetchContent_MakeAvailable(googletest)
 
-add_executable(cinema_tests my_tests.cpp)
+add_executable(cinema_tests
+
+    SeatTest.cpp
+    MovieTest.cpp
+    HallTest.cpp
+    SessionTest.cpp
+    TicketTest.cpp
+    BookingTest.cpp
+    BookingBuilderTest.cpp
+    CinemaTest.cpp
+)
 
 target_link_libraries(cinema_tests PRIVATE cinema_core GTest::gtest_main)
 
