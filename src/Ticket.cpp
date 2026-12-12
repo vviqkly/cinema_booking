@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Реализация методов класса Ticket
+ */
+
 #include "Ticket.hpp"
 #include <stdexcept>
 #include <cmath>

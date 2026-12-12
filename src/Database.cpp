@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Работа с базой данных SQLite
+ */
+
 #include "Cinema.hpp"
 #include <QSqlDatabase>
 #include <QSqlQuery>
@@ -7,6 +12,13 @@
 #include <stdexcept>
 #include <algorithm>
 
+/**
+ * \brief Выполнение SQL-запроса с параметрами
+ * \param db подключение к БД
+ * \param sql SQL-запрос
+ * \param values значения параметров запроса
+ * \return выполненный запрос
+ */
 static QSqlQuery execute(QSqlDatabase& db, const QString& sql, const QVariantList& values = {})
 {
     QSqlQuery query(db);
@@ -29,6 +41,10 @@ static QSqlQuery execute(QSqlDatabase& db, const QString& sql, const QVariantLis
     return query;
 }
 
+/**
+ * \brief Создание таблиц БД, если они ещё не существуют
+ * \details Таблицы: movies, halls, sessions, bookings, tickets
+ */
 static void createTables(QSqlDatabase& db)
 {
     execute(db,
@@ -88,6 +104,7 @@ QSqlDatabase openDatabase(const std::string& filename, const std::string& connec
         throw std::runtime_error(db.lastError().text().toStdString());
     }
 
+    // включение проверки внешних ключей
     execute(db, "PRAGMA foreign_keys = ON");
     createTables(db);
     return db;
@@ -102,12 +119,14 @@ void saveDatabase(const Cinema& cinema, QSqlDatabase& db)
 
     try
     {
+        // очистка таблиц в порядке, обратном их зависимостям
         execute(db, "DELETE FROM tickets");
         execute(db, "DELETE FROM bookings");
         execute(db, "DELETE FROM sessions");
         execute(db, "DELETE FROM halls");
         execute(db, "DELETE FROM movies");
 
+        // запись данных в таблицы с учётом внешних ключей
         for (const Movie& movie : cinema.getMovies())
         {
             execute(db,
@@ -190,6 +209,7 @@ void saveDatabase(const Cinema& cinema, QSqlDatabase& db)
     }
     catch (...)
     {
+        // откат транзакции при ошибке
         db.rollback();
         throw;
     }
@@ -197,6 +217,7 @@ void saveDatabase(const Cinema& cinema, QSqlDatabase& db)
 
 void loadDatabase(Cinema& cinema, QSqlDatabase& db)
 {
+    // загрузка во временный объект, чтобы при ошибке не менять текущие данные
     Cinema loaded;
 
     QSqlQuery query = execute(db, "SELECT * FROM movies ORDER BY id");
@@ -209,6 +230,7 @@ void loadDatabase(Cinema& cinema, QSqlDatabase& db)
             query.value(2).toString().toStdString(), query.value(3).toInt(),
             query.value(4).toInt(), query.value(5).toString().toStdString());
 
+        // следующий ID должен быть больше всех загруженных ID
         loaded.nextMovieId = std::max(loaded.nextMovieId, id + 1);
     }
 
@@ -316,5 +338,6 @@ void loadDatabase(Cinema& cinema, QSqlDatabase& db)
         loaded.nextBookingId = std::max(loaded.nextBookingId, id + 1);
     }
 
+    // замена текущих данных после успешной загрузки
     cinema = std::move(loaded);
 }

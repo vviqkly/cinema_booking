@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Запуск графического интерфейса кинотеатра
+ */
+
 #include "Cinema.hpp"
 #include <QApplication>
 #include <QSqlDatabase>
@@ -7,6 +12,11 @@
 
 int runGui(Cinema& cinema, QSqlDatabase& db);
 
+/**
+ * \brief Запуск графической версии
+ * \details Проверка наличия БД, загрузка данных и запуск интерфейса
+ * \return код завершения приложения
+ */
 int main(int argc, char* argv[])
 {
     QApplication app(argc, argv);

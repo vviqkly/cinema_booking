@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Реализация методов класса Cinema
+ */
+
 #include "Cinema.hpp"
 #include <stdexcept>
 

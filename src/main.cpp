@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Консольный интерфейс кинотеатра
+ */
+
 #include "Cinema.hpp"
 #include "BookingBuilder.hpp"
 #include <QCoreApplication>
@@ -12,6 +17,9 @@
 #include <windows.h>
 #endif
 
+/**
+ * \brief Чтение целого числа с проверкой ввода
+ */
 int readInt()
 {
     int value;
@@ -24,6 +32,10 @@ int readInt()
     return value;
 }
 
+/**
+ * \brief Вывод схемы зала для выбранного сеанса
+ * \details S - обычное место, V - VIP, X - занятое место
+ */
 void printSeats(const Cinema& cinema, int sessionId)
 {
     const Session& session = cinema.findSession(sessionId);
@@ -63,6 +75,11 @@ void printSeats(const Cinema& cinema, int sessionId)
     std::cout << "\nS - обычное, V - VIP, X - занято\n";
 }
 
+/**
+ * \brief Запуск консольной версии
+ * \details Загрузка данных, вывод меню, обработка команд и сохранение изменений в БД
+ * \return 0 при успешном завершении, 1 при ошибке
+ */
 int main(int argc, char* argv[])
 {
 #ifdef _WIN32
@@ -83,6 +100,7 @@ int main(int argc, char* argv[])
         QSqlDatabase db = openDatabase("cinema.db", "main");
         loadDatabase(cinema, db);
 
+        // основной цикл меню
         while (true)
         {
             std::cout << "\n      КИНОТЕАТР      \n"
@@ -155,6 +173,7 @@ int main(int argc, char* argv[])
 
                 case 4:
                 {
+                    // пошаговый выбор билетов для бронирования
                     BookingBuilder builder(cinema);
 
                     std::cout << "ID сеанса: ";
@@ -255,6 +274,7 @@ int main(int argc, char* argv[])
                 std::cout << "Ошибка: " << e.what() << "\n";
             }
 
+            // сохранение только после изменения данных
             if (changed)
             {
                 saveDatabase(cinema, db);

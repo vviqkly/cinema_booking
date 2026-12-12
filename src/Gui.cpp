@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Графический интерфейс кинотеатра (Qt)
+ */
+
 #include "Cinema.hpp"
 #include "BookingBuilder.hpp"
 #include <QtWidgets>
@@ -9,16 +14,26 @@
 #include <stdexcept>
 #include <limits>
 
+/**
+ * \brief Перевод времени из минут в формат HH:mm
+ */
 static QString timeText(int minutes)
 {
     return QTime(0, 0).addSecs(minutes * 60).toString("HH:mm");
 }
 
+/**
+ * \brief Форматирование цены (два знака после запятой)
+ */
 static QString money(double price)
 {
     return QString::number(price, 'f', 2) + " р.";
 }
 
+/**
+ * \brief Проверка наличия свободных мест на сеанс
+ * \return true, если сеанс не отменён и есть свободные места, иначе false
+ */
 static bool hasFreeSeats(const Cinema& cinema, const Session& session)
 {
     if (session.isCancelled())
@@ -30,6 +45,9 @@ static bool hasFreeSeats(const Cinema& cinema, const Session& session)
         < static_cast<std::size_t>(hall.getCapacity());
 }
 
+/**
+ * \brief Формирование строки с информацией о сеансе
+ */
 static QString sessionText(const Cinema& cinema, const Session& session)
 {
     return QString("%1 | %2 | %3 | %4 | %5")
@@ -42,6 +60,10 @@ static QString sessionText(const Cinema& cinema, const Session& session)
             cinema.findHall(session.getHallId()).getName()));
 }
 
+/**
+ * \brief Отображение места в таблице зала
+ * \details Цвет зависит от типа места и его доступности
+ */
 static void showSeat(QTableWidgetItem* item, const Seat& seat, bool available)
 {
     item->setTextAlignment(Qt::AlignCenter);
@@ -64,6 +86,10 @@ static void showSeat(QTableWidgetItem* item, const Seat& seat, bool available)
     }
 }
 
+/**
+ * \brief Добавление кнопок подтверждения и отмены в диалоговое окно
+ * \return true, если данные подтверждены, иначе false
+ */
 static bool confirmForm(QDialog& dialog, QFormLayout& form)
 {
     QDialogButtonBox buttons(QDialogButtonBox::Ok | QDialogButtonBox::Cancel);
@@ -77,6 +103,11 @@ static bool confirmForm(QDialog& dialog, QFormLayout& form)
     return dialog.exec() == QDialog::Accepted;
 }
 
+/**
+ * \brief Окно добавления или изменения фильма
+ * \param id 0 для добавления фильма, иначе ID фильма для изменения
+ * \return true, если данные были изменены, иначе false
+ */
 static bool movieDialog(QWidget* parent, Cinema& cinema, int id)
 {
     QDialog dialog(parent);
@@ -128,6 +159,10 @@ static bool movieDialog(QWidget* parent, Cinema& cinema, int id)
     return true;
 }
 
+/**
+ * \brief Окно добавления зала
+ * \return true, если зал добавлен, иначе false
+ */
 static bool hallDialog(QWidget* parent, Cinema& cinema)
 {
     QDialog dialog(parent);
@@ -162,6 +197,10 @@ static bool hallDialog(QWidget* parent, Cinema& cinema)
     return true;
 }
 
+/**
+ * \brief Окно добавления сеанса
+ * \return true, если сеанс добавлен, иначе false
+ */
 static bool sessionDialog(QWidget* parent, Cinema& cinema)
 {
     if (cinema.getMovies().empty() || cinema.getHalls().empty())
@@ -216,6 +255,13 @@ static bool sessionDialog(QWidget* parent, Cinema& cinema)
     return true;
 }
 
+/**
+ * \brief Создание и запуск графического интерфейса
+ * \details Вкладки: афиша, мои бронирования, администратор. Обработка действий пользователя с помощью сигналов и лямбда-функций
+ * \param cinema кинотеатр
+ * \param db подключение к БД
+ * \return код завершения приложения
+ */
 int runGui(Cinema& cinema, QSqlDatabase& db)
 {
     QWidget window;
@@ -242,6 +288,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
     QTabWidget* tabs = new QTabWidget;
     mainLayout->addWidget(tabs);
 
+    // вкладка афиши (выбор даты, фильма, сеанса и мест)
     QWidget* visitorPage = new QWidget;
     QVBoxLayout* visitorLayout = new QVBoxLayout(visitorPage);
 
@@ -325,6 +372,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
 
     BookingBuilder builder(cinema);
 
+    // вкладка поиска и отмены бронирования
     QWidget* bookingsPage = new QWidget;
     QVBoxLayout* bookingsLayout = new QVBoxLayout(bookingsPage);
 
@@ -355,6 +403,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
     bookingsLayout->addWidget(bookingInfo);
     bookingsLayout->addWidget(cancelBookingButton);
 
+    // вкладка администратора
     QWidget* adminPage = new QWidget;
     QVBoxLayout* adminLayout = new QVBoxLayout(adminPage);
 
@@ -389,6 +438,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
 
     adminLayout->addLayout(adminButtons);
 
+    // обработка исключений с выводом сообщения об ошибке
     auto guarded = [&](auto action)
         {
             try
@@ -402,6 +452,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             }
         };
 
+    // обновление схемы зала, цен и кол-ва свободных мест, сброс выбора
     auto updateSeats = [&]()
         {
             builder.reset();
@@ -457,6 +508,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             }
         };
 
+    // вывод доступных сеансов выбранного фильма на выбранную дату
     auto updateSessions = [&]()
         {
             int previousId = sessions->currentData().toInt();
@@ -510,6 +562,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             updateSeats();
         };
 
+    // вывод фильмов, на которые есть свободные места в выбранную дату
     auto updateMovies = [&]()
         {
             int previousId = movies->currentData().toInt();
@@ -546,6 +599,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             updateSessions();
         };
 
+    // вывод дат, на которые есть сеансы со свободными местами
     auto updateDates = [&]()
         {
             QString previousDate = dates->currentData().toString();
@@ -576,6 +630,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             updateMovies();
         };
 
+    // вывод информации о кинотеатре и занятости сеансов для администратора
     auto updateAdmin = [&]()
         {
             if (!isAdmin)
@@ -630,6 +685,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             adminList->setPlainText(QString::fromStdString(out.str()));
         };
 
+    // поиск бронирования по ID и имени посетителя
     auto findVisitorBooking = [&]() -> const Booking&
         {
             for (const Booking& booking : cinema.getBookings())
@@ -643,12 +699,14 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             throw std::invalid_argument("Бронирование не найдено");
         };
 
+    // сброс результата поиска бронирования
     auto clearSearch = [&]()
         {
             bookingInfo->clear();
             cancelBookingButton->setEnabled(false);
         };
 
+    // вывод найденного бронирования
     auto showBooking = [&]()
         {
             clearSearch();
@@ -664,6 +722,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             cancelBookingButton->setEnabled(booking.isActive());
         };
 
+    // обновление вкладок после изменения данных
     auto refresh = [&]()
         {
             updateDates();
@@ -671,6 +730,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             clearSearch();
         };
 
+    // сохранение данных, при ошибке восстановление из БД
     auto save = [&]()
         {
             try
@@ -698,6 +758,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             refresh();
         };
 
+    // обновление афиши при смене даты, фильма или сеанса
     QObject::connect(
         dates, &QComboBox::currentIndexChanged,
         &window, [&](int)
@@ -719,6 +780,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             guarded(updateSeats);
         });
 
+    // выбор или снятие выбора места с пересчётом стоимости
     QObject::connect(
         seats, &QTableWidget::cellClicked,
         &window, [&](int r, int n)
@@ -778,6 +840,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
                 });
         });
 
+    // подтверждение бронирования и сохранение в БД
     QObject::connect(
         bookButton, &QPushButton::clicked,
         &window, [&]()
@@ -817,6 +880,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
                 });
         });
 
+    // сброс выбранных мест
     QObject::connect(
         resetButton, &QPushButton::clicked,
         &window, [&]()
@@ -824,6 +888,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             guarded(updateSeats);
         });
 
+    // поиск бронирования
     QObject::connect(
         searchButton, &QPushButton::clicked,
         &window, [&]()
@@ -845,6 +910,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
             clearSearch();
         });
 
+    // отмена бронирования посетителем
     QObject::connect(
         cancelBookingButton, &QPushButton::clicked,
         &window, [&]()
@@ -865,6 +931,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
                 });
         });
 
+    // вход и выход из режима администратора
     QObject::connect(
         adminButton, &QPushButton::clicked,
         &window, [&]()
@@ -916,11 +983,13 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
                 });
         });
 
+    // диалог ввода ID объекта для администратора
     auto requestId = [&](const QString& text, bool& ok)
         {
             return QInputDialog::getInt(&window, "Администратор", text, 1, 1, std::numeric_limits<int>::max(), 1, &ok);
         };
 
+    // обработка действий администратора
     auto adminAction = [&](int action)
         {
             guarded([&]()
@@ -1006,6 +1075,7 @@ int runGui(Cinema& cinema, QSqlDatabase& db)
     QObject::connect(cancelSessionButton, &QPushButton::clicked,&window, [&]() { adminAction(6); });
     QObject::connect(adminCancelBooking, &QPushButton::clicked,&window, [&]() { adminAction(7); });
 
+    // оформление интерфейса (цвета, шрифты, кнопки)
     window.setStyleSheet(R"(
     QWidget {
         background-color: #fff5f8;

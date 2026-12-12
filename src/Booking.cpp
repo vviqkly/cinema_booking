@@ -1,3 +1,8 @@
+/**
+ * \file
+ * \brief Реализация методов класса Booking
+ */
+
 #include "Booking.hpp"
 #include <stdexcept>
 
